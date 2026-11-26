@@ -1,0 +1,42 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class GeonamesPlace < Model
+      def id: () -> String
+      # Known values: "geonames"
+      def dataset: () -> String
+      def geonameid: () -> Integer
+      def name: () -> String
+      def asciiname: () -> String
+      def alternatenames: () -> Array[String]
+      # Known values: "en", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de",
+      # "el", "es", "et", "eu", "fi", "fo", "fr", "ga", "gl", "gn", "he", "hi", "hr", "hu", "hy",
+      # "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "lt", "lv", "mk", "mn", "ms", "mt",
+      # "my", "nl", "no", "pl", "pt", "rm", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "ta", "th",
+      # "tr", "uk", "uz", "vi", "wa", "zh"
+      def language: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      # Known values: "A", "P"
+      def feature_class: () -> String
+      def feature_code: () -> String
+      def country_code: () -> String
+      def country_iso: () -> String
+      def cc2: () -> Array[String]
+      def admin1_name: () -> String
+      def admin1_geonameid: () -> Integer?
+      def admin1_code: () -> String
+      def admin2_name: () -> String
+      def admin2_geonameid: () -> Integer?
+      def admin2_code: () -> String
+      def admin3_code: () -> String
+      def admin4_code: () -> String
+      def population: () -> String
+      def elevation: () -> Integer?
+      def dem: () -> Integer?
+      def timezone: () -> String
+      def modification_date: () -> String
+    end
+  end
+end

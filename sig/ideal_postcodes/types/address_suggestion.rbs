@@ -1,0 +1,11 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class AddressSuggestion < Model
+      def id: () -> String
+      def suggestion: () -> String
+      def urls: () -> Hash[String, untyped]
+    end
+  end
+end

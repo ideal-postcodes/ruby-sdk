@@ -1,0 +1,78 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class KartverketAddress < Model
+      def id: () -> String
+      # Known values: "kartverket"
+      def dataset: () -> String
+      # Known values: "Norway", "Svalbard and Jan Mayen"
+      def country: () -> String
+      # Known values: "NOR", "SJM"
+      def country_iso: () -> String
+      # Known values: "NO", "SJ"
+      def country_iso_2: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      # Known values: "no"
+      def language: () -> String
+      def address: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def lokal_id: () -> String
+      def kommunenummer: () -> String
+      def kommunenavn: () -> String
+      def adressetype: () -> String
+      def adressetilleggsnavn: () -> String
+      def adressetilleggsnavn_kilde: () -> String
+      def adressekode: () -> (String | Integer)
+      def adressenavn: () -> String
+      def nummer: () -> (String | Integer)
+      def bokstav: () -> String
+      def gardsnummer: () -> Integer
+      def bruksnummer: () -> Integer
+      def festenummer: () -> (String | Integer)
+      def seksjonsnummer: () -> (String | Integer)
+      def undernummer: () -> (String | Integer)
+      def adresse_tekst: () -> String
+      def adresse_tekst_uten_adressetilleggsnavn: () -> String
+      def bruksenhet_id: () -> String
+      def bruksenhetsnummer_tekst: () -> String
+      def offisiell_adresse_tekst: () -> String
+      def offisiell_adresse_tekst_uten_adressetilleggsnavn: () -> String
+      def epsg_kode: () -> Integer
+      def nord: () -> String
+      def oest: () -> String
+      def postnummer: () -> String
+      def poststed: () -> String
+      def grunnkretsnummer: () -> String
+      def grunnkretsnavn: () -> String
+      def soknenummer: () -> String
+      def soknenavn: () -> String
+      def organisasjonsnummer: () -> String
+      def tettstednummer: () -> String
+      def tettstednavn: () -> String
+      def valgkretsnummer: () -> (String | Integer)
+      def valgkretsnavn: () -> String
+      def oppdateringsdato: () -> String
+      def datauttaksdato: () -> String
+      def adresse_id: () -> String
+      def uuid_adresse: () -> String
+      def uuid_bruksenhet: () -> String
+      def atkomst_id: () -> String
+      def uuid_atkomst: () -> String
+      def atkomst_nord: () -> String
+      def atkomst_oest: () -> String
+      def sommeratkomst_id: () -> String
+      def uuid_sommeratkomst: () -> String
+      def sommeratkomst_nord: () -> String
+      def sommeratkomst_oest: () -> String
+      def vinteratkomst_id: () -> String
+      def uuid_vinteratkomst: () -> String
+      def vinteratkomst_nord: () -> String
+      def vinteratkomst_oest: () -> String
+      def fylke: () -> String
+      def landsdel: () -> String
+    end
+  end
+end

@@ -1,0 +1,17 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class InvalidPhoneNumber < Model
+      # Known values: false
+      def valid: () -> bool
+      def national_format: () -> nil
+      def international_format: () -> nil
+      def iso_country: () -> nil
+      def iso_country_2: () -> nil
+      def country: () -> nil
+      def current_carrier: () -> nil
+      def original_carrier: () -> nil
+    end
+  end
+end

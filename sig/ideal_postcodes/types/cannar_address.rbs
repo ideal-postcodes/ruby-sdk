@@ -1,0 +1,62 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class CannarAddress < Model
+      def id: () -> String
+      # Known values: "cannar"
+      def dataset: () -> String
+      # Known values: "Canada"
+      def country: () -> String
+      # Known values: "CAN"
+      def country_iso: () -> String
+      # Known values: "CA"
+      def country_iso_2: () -> String
+      # Known values: "en", "fr"
+      def language: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def loc_guid: () -> String
+      def addr_guid: () -> String
+      def apt_no_label: () -> String
+      def civic_no: () -> String
+      def civic_no_suffix: () -> String
+      def official_street_name: () -> String
+      def official_street_type: () -> String
+      def official_street_dir: () -> String
+      def prov_code: () -> String
+      def csd_eng_name: () -> String
+      def csd_fre_name: () -> String
+      def csd_type_eng_code: () -> String
+      def csd_type_fre_code: () -> String
+      def mail_street_name: () -> String
+      def mail_street_type: () -> String
+      def mail_street_dir: () -> String
+      def mail_mun_name: () -> String
+      def mail_prov_abvn: () -> String
+      def mail_postal_code: () -> String
+      def bg_dls_lsd: () -> String
+      def bg_dls_qtr: () -> String
+      def bg_dls_sctn: () -> String
+      def bg_dls_twnshp: () -> String
+      def bg_dls_rng: () -> String
+      def bg_dls_mrd: () -> String
+      def bg_x: () -> String
+      def bg_y: () -> String
+      def bu_n_civic_add: () -> String
+      def bu_use: () -> String
+      def csd_code: () -> String
+      def fed_code: () -> String
+      def fed_eng_name: () -> String
+      def fed_fre_name: () -> String
+      def er_code: () -> String
+      def er_eng_name: () -> String
+      def er_fre_name: () -> String
+      def reppoint_latitude: () -> (String | Float)
+      def reppoint_longitude: () -> (String | Float)
+    end
+  end
+end

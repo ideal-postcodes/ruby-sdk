@@ -1,0 +1,37 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class HereAddress < Model
+      def id: () -> String
+      def country_iso: () -> String
+      # Known values: "herewe", "heret", "heresa", "hereo", "herena", "heremeas", "heremea",
+      # "herem", "herei", "herehk", "hereee", "hereap"
+      def dataset: () -> String
+      def language: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def line_3: () -> String
+      def line_4: () -> String
+      def line_5: () -> String
+      def address: () -> String
+      def delivery_latitude: () -> (String | Float)
+      def delivery_longitude: () -> (String | Float)
+      def building_name: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def street_name: () -> String
+      def postal_code: () -> String
+      def order1_name: () -> String
+      def order2_name: () -> String
+      def order8_name: () -> String
+      def builtup_name: () -> String
+      def poi_name: () -> String
+      def building_unit_name: () -> String
+      def level_name: () -> String
+      def unit_name: () -> String
+      def suppl_address_info: () -> String
+      def building_grp_name: () -> String
+    end
+  end
+end

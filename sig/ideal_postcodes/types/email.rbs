@@ -1,0 +1,16 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Email < Model
+      # Known values: "deliverable", "not_deliverable"
+      def result: () -> String
+      def deliverable: () -> bool
+      def disposable: () -> bool
+      def free: () -> bool
+      def role: () -> bool
+      def catchall: () -> bool
+      def suggestions: () -> Array[String]
+    end
+  end
+end

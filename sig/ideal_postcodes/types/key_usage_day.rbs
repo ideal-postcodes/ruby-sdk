@@ -1,0 +1,10 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class KeyUsageDay < Model
+      def date: () -> String
+      def count: () -> Integer
+    end
+  end
+end

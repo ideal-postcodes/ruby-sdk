@@ -1,0 +1,46 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class BanAddress < Model
+      def id: () -> String
+      # Known values: "ban"
+      def dataset: () -> String
+      # Known values: "France"
+      def country: () -> String
+      # Known values: "FRA"
+      def country_iso: () -> String
+      # Known values: "FR"
+      def country_iso_2: () -> String
+      # Known values: "fr"
+      def language: () -> String
+      def address: () -> String
+      def line_1: () -> String?
+      def line_2: () -> String?
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def id_fantoir: () -> String?
+      def numero: () -> Integer?
+      def rep: () -> String?
+      def nom_voie: () -> String
+      def code_postal: () -> String?
+      def code_insee: () -> String
+      def nom_commune: () -> String
+      def code_insee_ancienne_commune: () -> String?
+      def nom_ancienne_commune: () -> String?
+      def x: () -> String?
+      def y: () -> String?
+      def lon: () -> String?
+      def lat: () -> String?
+      def type_position: () -> String?
+      def alias: () -> String?
+      def nom_ld: () -> String?
+      def libelle_acheminement: () -> String?
+      def nom_afnor: () -> String?
+      def source_position: () -> String?
+      def source_nom_voie: () -> String?
+      def certification_commune: () -> bool?
+      def cad_parcelles: () -> String?
+    end
+  end
+end

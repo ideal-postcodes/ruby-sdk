@@ -1,0 +1,9 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class DeletedConfig < Model
+      def deleted: () -> Integer
+    end
+  end
+end

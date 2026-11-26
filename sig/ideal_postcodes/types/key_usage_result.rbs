@@ -1,0 +1,13 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class KeyUsageResult < Model
+      def start: () -> String
+      def end: () -> String
+      def total: () -> Integer
+      def dailyCount: () -> Array[Types::KeyUsageDay]
+      alias daily_count dailyCount
+    end
+  end
+end

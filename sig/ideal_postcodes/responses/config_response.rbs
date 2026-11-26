@@ -1,0 +1,13 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Responses
+    class ConfigResponse < Model
+      def result: () -> Types::Config
+      # Known values: 2000
+      def code: () -> Integer
+      # Known values: "Success"
+      def message: () -> String
+    end
+  end
+end

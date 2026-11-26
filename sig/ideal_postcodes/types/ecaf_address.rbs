@@ -1,0 +1,45 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class EcafAddress < Model
+      def id: () -> String
+      # Known values: "ecaf"
+      def dataset: () -> String
+      # Known values: "IRL"
+      def country_iso: () -> String
+      # Known values: "IE"
+      def country_iso_2: () -> String
+      # Known values: "Ireland"
+      def country: () -> String
+      # Known values: "en", "ga"
+      def language: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def line_3: () -> String
+      def line_4: () -> String
+      def line_5: () -> String
+      def line_6: () -> String
+      def line_7: () -> String
+      def line_8: () -> String
+      def line_9: () -> String
+      def department: () -> String
+      def organisation: () -> String
+      def sub_building_name: () -> String
+      def building_name: () -> String
+      def building_number: () -> String
+      def building_group: () -> String
+      def primary_thoroughfare: () -> String
+      def secondary_thoroughfare: () -> String
+      def primary_locality: () -> String
+      def secondary_locality: () -> String
+      def tertiary_locality: () -> String
+      def post_county: () -> String
+      def eircode: () -> String
+      def address_reference: () -> String
+      def longitude: () -> (String | Float)
+      def latitude: () -> (String | Float)
+      def ecaf_id: () -> String?
+    end
+  end
+end

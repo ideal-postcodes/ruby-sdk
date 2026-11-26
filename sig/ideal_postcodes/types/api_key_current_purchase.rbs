@@ -1,0 +1,11 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKeyCurrentPurchase < Model
+      def expires: () -> String?
+      def purchased: () -> Integer
+      def consumed: () -> Integer
+    end
+  end
+end

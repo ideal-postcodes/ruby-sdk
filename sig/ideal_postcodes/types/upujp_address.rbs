@@ -1,0 +1,156 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class UpujpAddress < Model
+      def id: () -> String
+      # Known values: "upujp"
+      def dataset: () -> String
+      # Known values: "Japan"
+      def country: () -> String
+      # Known values: "JPN"
+      def country_iso: () -> String
+      # Known values: "JP"
+      def country_iso_2: () -> String
+      # Known values: "ja", "en"
+      def language: () -> String
+      # Known values: "Hani", "Hira", "Latn"
+      def script: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def building_name: () -> String
+      def neighbourhood: () -> String
+      def district: () -> String
+      def city: () -> String
+      def prefecture: () -> String
+      def postcode: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def org_id: () -> String
+      def org_type_ind: () -> (String | Float)
+      def org_sub_type_ind: () -> (String | Float)
+      def org_loc_id: () -> String
+      def org_dis_id: () -> String
+      def org_nei_id: () -> String
+      def org_org_id: () -> String
+      def org_name: () -> String
+      def org_name_trans: () -> String
+      def org_loc_sfx: () -> String
+      def org_loc_sfx_trans: () -> String
+      def org_adr: () -> String
+      def org_adr_trans: () -> String
+      def org_po_ind: () -> (String | Float)
+      def org_po_start: () -> String
+      def org_po_end: () -> String
+      def org_dsc: () -> String
+      def org_dsc_trans: () -> String
+      def org_pcode: () -> String
+      def org_pcode_fin: () -> String
+      def org_script: () -> String
+      def org_language: () -> String
+      def str_id: () -> String
+      def str_key: () -> String
+      def str_loc_id: () -> String
+      def str_dis_id: () -> String
+      def str_nei_id: () -> String
+      def str_org_id: () -> String
+      def str_pfx: () -> String
+      def str_pfx_trans: () -> String
+      def str_qlf_pre: () -> String
+      def str_qlf_pre_trans: () -> String
+      def str_qlf_suc: () -> String
+      def str_qlf_suc_trans: () -> String
+      def str_name: () -> String
+      def str_name_trans: () -> String
+      def str_loc_sfx: () -> String
+      def str_loc_sfx_trans: () -> String
+      def str_type: () -> String
+      def str_type_trans: () -> String
+      def str_type_abv: () -> String
+      def str_type_abv_trans: () -> String
+      def str_adr_num_key: () -> String
+      def str_from_num: () -> (String | Float)
+      def str_from_unit: () -> String
+      def str_from_alph: () -> String
+      def str_to_num: () -> (String | Float)
+      def str_to_unit: () -> String
+      def str_to_alph: () -> String
+      def str_evenodd: () -> (String | Float)
+      def str_dsc: () -> String
+      def str_dsc_trans: () -> String
+      def str_blg_id: () -> String
+      def str_blg_name: () -> String
+      def str_blg_name_trans: () -> String
+      def str_blg_type: () -> String
+      def str_blg_type_trans: () -> String
+      def str_blg_dsc: () -> String
+      def str_blg_dsc_trans: () -> String
+      def str_ref_str_id: () -> String
+      def str_pcode: () -> String
+      def str_script: () -> String
+      def str_language: () -> String
+      def sub_dis_id: () -> String
+      def sub_dis_key: () -> String
+      def sub_loc_id: () -> String
+      def sub_loc_sfx: () -> String
+      def sub_loc_sfx_trans: () -> String
+      def sub_dis_name: () -> String
+      def sub_dis_name_trans: () -> String
+      def sub_dis_sfx: () -> String
+      def sub_dis_sfx_trans: () -> String
+      def sub_dis_dsc: () -> String
+      def sub_dis_dsc_trans: () -> String
+      def sub_dis_pcode: () -> String
+      def sub_dis_pcode_fin: () -> String
+      def sub_nei_id: () -> String
+      def sub_nei_key: () -> String
+      def sub_nei_name: () -> String
+      def sub_nei_name_trans: () -> String
+      def sub_nei_sfx: () -> String
+      def sub_nei_sfx_trans: () -> String
+      def sub_nei_zone_from: () -> String
+      def sub_nei_zone_to: () -> String
+      def sub_nei_dsc: () -> String
+      def sub_nei_dsc_trans: () -> String
+      def sub_nei_pcode: () -> String
+      def sub_script: () -> String
+      def sub_language: () -> String
+      def loc_id: () -> String
+      def loc_key: () -> String
+      def loc_adm1_id: () -> String
+      def loc_adm1_key: () -> String
+      def loc_adm1_name: () -> String
+      def loc_adm1_name_trans: () -> String
+      def loc_adm1_sfx: () -> String
+      def loc_adm1_sfx_trans: () -> String
+      def loc_adm1_abv: () -> String
+      def loc_adm1_abv_trans: () -> String
+      def loc_adm2_id: () -> String
+      def loc_adm2_key: () -> String
+      def loc_adm2_name: () -> String
+      def loc_adm2_name_trans: () -> String
+      def loc_adm2_sfx: () -> String
+      def loc_adm2_sfx_trans: () -> String
+      def loc_adm2_abv: () -> String
+      def loc_adm2_abv_trans: () -> String
+      def loc_adm3_id: () -> String
+      def loc_adm3_key: () -> String
+      def loc_adm3_name: () -> String
+      def loc_adm3_name_trans: () -> String
+      def loc_adm3_sfx: () -> String
+      def loc_adm3_sfx_trans: () -> String
+      def loc_adm3_abv: () -> String
+      def loc_adm3_abv_trans: () -> String
+      def loc_name: () -> String
+      def loc_name_trans: () -> String
+      def loc_sfx: () -> String
+      def loc_sfx_trans: () -> String
+      def loc_pcode: () -> String
+      def loc_pcode_fin: () -> String
+      def loc_dsc: () -> String
+      def loc_dsc_trans: () -> String
+      def loc_script: () -> String
+      def loc_language: () -> String
+    end
+  end
+end

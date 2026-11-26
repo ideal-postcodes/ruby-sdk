@@ -1,0 +1,10 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKeyMonthlyLimit < Model
+      def limit: () -> Integer?
+      def consumed: () -> Integer
+    end
+  end
+end

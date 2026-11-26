@@ -1,0 +1,136 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Address < Model
+      def id: () -> String
+      # Known values: "paf", "pafw", "pafa", "mr", "nyb", "usps", "ecaf", "ecad", "ab", "abp",
+      # "herewe", "heret", "heresa", "hereo", "herena", "heremeas", "heremea", "herem", "herei",
+      # "herehk", "hereee", "hereap", "gnaf", "kadaster", "kartverket", "sdfi", "cannar", "fodbosa",
+      # "mois", "upujp", "bev", "ban", "swt"
+      def dataset: () -> String
+      # Known values: "GBR", "IMN", "JEY", "GGY", "USA", "PRI", "GUM", "IRL", "VAT", "FRA", "GRL",
+      # "NLD", "LUX", "AUT", "GIB", "LIE", "FIN", "ISL", "CHE", "PRT", "BEL", "MCO", "ITA", "FRO",
+      # "NOR", "DNK", "SMR", "MLT", "AND", "SWE", "DEU", "ESP", "SJM", "BRN", "IDN", "KHM", "MMR",
+      # "MYS", "PHL", "SGP", "THA", "TLS", "VNM", "ALB", "ARM", "AZE", "BGR", "BIH", "BLR", "CYP",
+      # "CZE", "EST", "GEO", "GRC", "HRV", "HUN", "KAZ", "KGZ", "LTU", "LVA", "MDA", "MKD", "MNE",
+      # "POL", "ROU", "RUS", "SRB", "SVK", "SVN", "TUR", "UKR", "UZB", "XKX", "HKG", "BGD", "IND",
+      # "LKA", "MAC", "AGO", "ARE", "BFA", "BHR", "BWA", "CMR", "EGY", "GHA", "ISR", "JOR", "KEN",
+      # "KWT", "LBN", "LSO", "MAR", "MOZ", "MUS", "MYT", "NAM", "NGA", "OMN", "QAT", "REU", "SAU",
+      # "SEN", "SWZ", "TUN", "ZAF", "ZMB", "ZWE", "BHS", "BLZ", "BMU", "CAN", "CRI", "CYM", "DOM",
+      # "GTM", "HND", "HTI", "JAM", "MEX", "NIC", "PAN", "SLV", "VGB", "AUS", "CCK", "CXR", "FJI",
+      # "NCL", "NFK", "NZL", "PYF", "TON", "VUT", "ABW", "ARG", "BLM", "BOL", "BRA", "BRB", "CHL",
+      # "COL", "CUW", "DMA", "ECU", "GLP", "GUF", "GUY", "MAF", "MTQ", "PER", "PRY", "SUR", "TTO",
+      # "URY", "VEN", "TWN", "CHN", "JPN", "KOR", "LAO", "MNG", "PNG", "PRK", "SLB", "TJK", "TKM",
+      # "BTN", "IOT", "MDV", "NPL", "PAK", "AFG", "BDI", "BEN", "CAF", "CIV", "COD", "COG", "COM",
+      # "CPV", "DJI", "DZA", "ERI", "ESH", "ETH", "GAB", "GIN", "GMB", "GNB", "GNQ", "IRN", "IRQ",
+      # "LBR", "LBY", "MDG", "MLI", "MRT", "MWI", "NER", "RWA", "SHN", "SLE", "SOM", "SSD", "STP",
+      # "SYC", "TCD", "TGO", "TZA", "UGA", "SDN", "SYR", "YEM", "CUB", "SPM", "TCA", "COK", "KIR",
+      # "NIU", "NRU", "PCN", "TKL", "TUV", "WLF", "WSM", "AIA", "ATG", "BES", "FLK", "GRD", "KNA",
+      # "LCA", "MSR", "SGS", "SXM", "VCT", "ASM", "FSM", "MHL", "MNP", "PLW", "VIR"
+      def country_iso: () -> String
+      # Known values: "GB", "IM", "JE", "GG", "US", "PR", "GU", "IE", "VA", "FR", "GL", "NL", "LU",
+      # "AT", "GI", "LI", "FI", "IS", "CH", "PT", "BE", "MC", "IT", "FO", "NO", "DK", "SM", "MT",
+      # "AD", "SE", "DE", "ES", "SJ", "BS", "BZ", "BM", "CA", "CR", "KY", "DO", "GT", "HN", "HT",
+      # "JM", "MX", "NI", "PA", "SV", "VG", "AU", "CC", "CX", "FJ", "NC", "NF", "NZ", "PF", "TO",
+      # "VU", "AW", "AR", "BL", "BO", "BR", "BB", "CL", "CO", "CW", "DM", "EC", "GP", "GD", "GF",
+      # "GY", "MF", "MQ", "PE", "PY", "SR", "TT", "UY", "VE", "TW", "BN", "ID", "KH", "MM", "MY",
+      # "PH", "SG", "TH", "TL", "VN", "AL", "AM", "AZ", "BG", "BA", "BY", "CY", "CZ", "EE", "GE",
+      # "GR", "HR", "HU", "KZ", "KG", "XK", "LT", "LV", "MD", "MK", "ME", "PL", "RO", "RU", "RS",
+      # "SK", "SI", "TR", "UA", "UZ", "HK", "BD", "IN", "LK", "MO", "AO", "AE", "BF", "BH", "BW",
+      # "CM", "EG", "GH", "IL", "JO", "KE", "KW", "LB", "LS", "MA", "MZ", "MU", "YT", "NA", "NG",
+      # "OM", "QA", "RE", "SA", "SN", "SZ", "TN", "ZA", "ZM", "ZW", "CN", "JP", "KR", "LA", "MN",
+      # "PG", "KP", "SB", "TJ", "TM", "BT", "IO", "MV", "NP", "PK", "AF", "BI", "BJ", "CF", "CI",
+      # "CD", "CG", "KM", "CV", "DJ", "DZ", "ER", "EH", "ET", "GA", "GN", "GM", "GW", "GQ", "IR",
+      # "IQ", "LR", "LY", "MG", "ML", "MR", "MW", "NE", "RW", "SH", "SL", "SO", "SS", "ST", "SC",
+      # "TD", "TG", "TZ", "UG", "SD", "SY", "YE", "CU", "PM", "TC", "CK", "KI", "NU", "NR", "PN",
+      # "TK", "TV", "WF", "WS", "AI", "AG", "BQ", "FK", "KN", "LC", "MS", "GS", "SX", "VC", "AS",
+      # "FM", "MH", "MP", "PW", "VI"
+      def country_iso_2: () -> String
+      # Known values: "United Kingdom", "England", "Scotland", "Wales", "Northern Ireland", "Isle of
+      # Man", "Jersey", "Guernsey", "Channel Islands", "Guam", "United States", "Puerto Rico",
+      # "Ireland", "Vatican City", "France", "Greenland", "Netherlands", "Luxembourg", "Austria",
+      # "Gibraltar", "Liechtenstein", "Finland", "Iceland", "Switzerland", "Portugal", "Belgium",
+      # "Monaco", "Italy", "Faroe Islands", "Norway", "Denmark", "San Marino", "Malta", "Andorra",
+      # "Sweden", "Germany", "Spain", "Svalbard and Jan Mayen", "Bahamas", "Belize", "Bermuda",
+      # "Canada", "Costa Rica", "Cayman Islands", "Dominican Republic", "Guatemala", "Honduras",
+      # "Haiti", "Jamaica", "Mexico", "Nicaragua", "Panama", "El Salvador", "British Virgin
+      # Islands", "Australia", "Cocos (Keeling) Islands", "Christmas Island", "Fiji", "New
+      # Caledonia", "Norfolk Island", "New Zealand", "French Polynesia", "Tonga", "Vanuatu",
+      # "Aruba", "Argentina", "Saint Barthélemy", "Bolivia", "Brazil", "Barbados", "Chile",
+      # "Colombia", "Curaçao", "Dominica", "Ecuador", "Guadeloupe", "Grenada", "French Guiana",
+      # "Guyana", "Saint Martin (French part)", "Martinique", "Peru", "Paraguay", "Suriname",
+      # "Trinidad and Tobago", "Uruguay", "Venezuela", "Taiwan", "Brunei Darussalam", "Indonesia",
+      # "Cambodia", "Myanmar", "Malaysia", "Philippines", "Singapore", "Thailand", "Timor-Leste",
+      # "Vietnam", "Albania", "Armenia", "Azerbaijan", "Bulgaria", "Bosnia and Herzegovina",
+      # "Belarus", "Cyprus", "Czech Republic", "Estonia", "Georgia", "Greece", "Croatia", "Hungary",
+      # "Kazakhstan", "Kyrgyzstan", "Kosovo", "Lithuania", "Latvia", "Moldova", "North Macedonia",
+      # "Montenegro", "Poland", "Romania", "Russia", "Serbia", "Slovakia", "Slovenia", "Turkey",
+      # "Ukraine", "Uzbekistan", "Hong Kong", "Bangladesh", "India", "Sri Lanka", "Macau", "Angola",
+      # "United Arab Emirates", "Burkina Faso", "Bahrain", "Botswana", "Cameroon", "Egypt", "Ghana",
+      # "Israel", "Jordan", "Kenya", "Kuwait", "Lebanon", "Lesotho", "Morocco", "Mozambique",
+      # "Mauritius", "Mayotte", "Namibia", "Nigeria", "Oman", "Qatar", "Réunion", "Saudi Arabia",
+      # "Senegal", "Eswatini", "Tunisia", "South Africa", "Zambia", "Zimbabwe", "China", "Japan",
+      # "South Korea", "Laos", "Mongolia", "Papua New Guinea", "North Korea", "Solomon Islands",
+      # "Tajikistan", "Turkmenistan", "Bhutan", "British Indian Ocean Territory", "Maldives",
+      # "Nepal", "Pakistan", "Afghanistan", "Burundi", "Benin", "Central African Republic", "Côte
+      # d'Ivoire", "Democratic Republic of the Congo", "Republic of the Congo", "Comoros", "Cape
+      # Verde", "Djibouti", "Algeria", "Eritrea", "Western Sahara", "Ethiopia", "Gabon", "Guinea",
+      # "Gambia", "Guinea-Bissau", "Equatorial Guinea", "Iran", "Iraq", "Liberia", "Libya",
+      # "Madagascar", "Mali", "Mauritania", "Malawi", "Niger", "Rwanda", "Saint Helena", "Sierra
+      # Leone", "Somalia", "South Sudan", "São Tomé and Príncipe", "Seychelles", "Chad", "Togo",
+      # "Tanzania", "Uganda", "Sudan", "Syria", "Yemen", "Cuba", "Saint Pierre and Miquelon", "Turks
+      # and Caicos Islands", "Cook Islands", "Kiribati", "Niue", "Nauru", "Pitcairn Islands",
+      # "Tokelau", "Tuvalu", "Wallis and Futuna", "Samoa", "Anguilla", "Antigua and Barbuda",
+      # "Bonaire, Sint Eustatius and Saba", "Falkland Islands (Malvinas)", "Saint Kitts and Nevis",
+      # "Saint Lucia", "Montserrat", "South Georgia and the South Sandwich Islands", "Sint Maarten
+      # (Dutch part)", "Saint Vincent and the Grenadines", "American Samoa", "Federated States of
+      # Micronesia", "Marshall Islands", "Northern Mariana Islands", "Palau", "United States Virgin
+      # Islands"
+      def country: () -> String
+      # Known values: "en", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de",
+      # "el", "es", "et", "eu", "fi", "fo", "fr", "ga", "gl", "gn", "he", "hi", "hr", "hu", "hy",
+      # "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "lt", "lv", "mk", "mn", "ms", "mt",
+      # "my", "nl", "no", "pl", "pt", "rm", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "ta", "th",
+      # "tr", "uk", "uz", "vi", "wa", "zh"
+      def language: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def line_3: () -> String
+      def post_town: () -> String
+      def postcode: () -> String
+      def county: () -> String
+      def county_code: () -> String
+      def uprn: () -> String
+      def udprn: () -> (Integer | String)
+      def umprn: () -> (String | Float)
+      def postcode_outward: () -> String
+      def postcode_inward: () -> String
+      def dependant_locality: () -> String
+      def double_dependant_locality: () -> String
+      def thoroughfare: () -> String
+      def dependant_thoroughfare: () -> String
+      def building_number: () -> String
+      def building_name: () -> String
+      def sub_building_name: () -> String
+      def po_box: () -> String
+      def department_name: () -> String
+      def organisation_name: () -> String
+      # Known values: "S", "L", ""
+      def postcode_type: () -> String
+      def su_organisation_indicator: () -> String
+      def delivery_point_suffix: () -> String
+      def premise: () -> String
+      def administrative_county: () -> String
+      def postal_county: () -> String
+      def traditional_county: () -> String
+      def district: () -> String
+      def ward: () -> String
+      def longitude: () -> (String | Float)
+      def latitude: () -> (String | Float)
+      def eastings: () -> (String | Float)
+      def northings: () -> (String | Float)
+      def native: () -> Types::NativeRecord::t?
+    end
+  end
+end

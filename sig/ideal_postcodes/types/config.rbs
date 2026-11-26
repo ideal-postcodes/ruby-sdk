@@ -1,0 +1,14 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Config < Model
+      def updatedAt: () -> String
+      alias updated_at updatedAt
+      def createdAt: () -> String
+      alias created_at createdAt
+      def name: () -> String
+      def payload: () -> String
+    end
+  end
+end

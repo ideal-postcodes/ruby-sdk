@@ -1,0 +1,12 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class AddressResult < Model
+      def hits: () -> Array[Types::AddressListItem]
+      def total: () -> Integer
+      def limit: () -> Integer
+      def page: () -> Integer
+    end
+  end
+end

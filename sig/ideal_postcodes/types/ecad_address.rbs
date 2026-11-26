@@ -1,0 +1,84 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class EcadAddress < Model
+      def id: () -> String
+      # Known values: "ecad"
+      def dataset: () -> String
+      # Known values: "IRL"
+      def country_iso: () -> String
+      # Known values: "IE"
+      def country_iso_2: () -> String
+      # Known values: "Ireland"
+      def country: () -> String
+      # Known values: "en", "ga"
+      def language: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def line_3: () -> String
+      def line_4: () -> String
+      def line_5: () -> String
+      def line_6: () -> String
+      def line_7: () -> String
+      def line_8: () -> String
+      def line_9: () -> String
+      def department: () -> String
+      def organisation: () -> String
+      def sub_building_name: () -> String
+      def building_name: () -> String
+      def building_number: () -> String
+      def building_group: () -> String
+      def primary_thoroughfare: () -> String
+      def secondary_thoroughfare: () -> String
+      def primary_locality: () -> String
+      def secondary_locality: () -> String
+      def tertiary_locality: () -> String
+      def post_county: () -> String
+      def eircode: () -> String
+      def address_reference: () -> String
+      def longitude: () -> (String | Float)
+      def latitude: () -> (String | Float)
+      def ecad_id: () -> String?
+      def organisation_id: () -> String?
+      def address_point_id: () -> String?
+      def building_id: () -> String?
+      def building_group_id: () -> String?
+      def primary_thoroughfare_id: () -> String?
+      def secondary_thoroughfare_id: () -> String?
+      def primary_locality_id: () -> String?
+      def secondary_locality_id: () -> String?
+      def post_town: () -> String?
+      def post_town_id: () -> String?
+      def post_county_id: () -> String?
+      def nua: () -> bool?
+      def gaeltacht: () -> bool?
+      def address_type: () -> String?
+      def building_address_type: () -> String?
+      def building_group_address_type: () -> String?
+      def primary_locality_address_type: () -> String?
+      def secondary_locality_address_type: () -> String?
+      def building_type: () -> String?
+      # Known values: "Y", "N", ""
+      def holiday_home: () -> String?
+      # Known values: "Y", "N", ""
+      def under_construction: () -> String?
+      # Known values: "R", "C", "B", "U", ""
+      def building_use: () -> String?
+      # Known values: "Y", "N", ""
+      def vacant: () -> String?
+      # Known values: "Y", "N", ""
+      def org_vacant: () -> String?
+      def nace_code: () -> String?
+      def nace_category: () -> String?
+      def local_authority: () -> String?
+      def ded_id: () -> String?
+      def small_area_id: () -> String?
+      def townland_id: () -> String?
+      def gaeltacht_id: () -> String?
+      def postaim_presort_61: () -> String?
+      def postaim_presort_152: () -> String?
+      def publicity_post_zone: () -> String?
+    end
+  end
+end

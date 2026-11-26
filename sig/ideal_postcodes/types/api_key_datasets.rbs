@@ -1,0 +1,46 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKeyDatasets < Model
+      def paf: () -> bool
+      def pafa: () -> bool
+      def pafw: () -> bool
+      def mr: () -> bool
+      def nyb: () -> bool
+      def ab: () -> bool
+      def abp: () -> bool?
+      def nip: () -> bool
+      def usps: () -> bool
+      def ecad: () -> bool
+      def ecaf: () -> bool
+      def gnaf: () -> bool
+      def hereap: () -> bool
+      def herehk: () -> bool
+      def herei: () -> bool
+      def herem: () -> bool
+      def heremea: () -> bool
+      def heremeas: () -> bool
+      def herena: () -> bool
+      def hereo: () -> bool
+      def heresa: () -> bool
+      def heret: () -> bool
+      def hereee: () -> bool
+      def herewe: () -> bool
+      def phone: () -> bool
+      def email: () -> bool
+      def kadaster: () -> bool
+      def kartverket: () -> bool
+      def mois: () -> bool
+      def sdfi: () -> bool
+      def cannar: () -> bool
+      def fodbosa: () -> bool
+      def upujp: () -> bool
+      def bev: () -> bool
+      def ban: () -> bool
+      def swt: () -> bool
+      def gbrcleanse: () -> bool
+      def uspscleanse: () -> bool
+    end
+  end
+end

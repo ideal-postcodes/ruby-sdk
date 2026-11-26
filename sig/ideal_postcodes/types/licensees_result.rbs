@@ -1,0 +1,11 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class LicenseesResult < Model
+      def licensees: () -> Array[Types::Licensee]
+      def hasMore: () -> bool
+      alias has_more hasMore
+    end
+  end
+end

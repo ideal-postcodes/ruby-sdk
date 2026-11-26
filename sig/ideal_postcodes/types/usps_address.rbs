@@ -1,0 +1,63 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class UspsAddress < Model
+      def id: () -> String
+      # Known values: "usps"
+      def dataset: () -> String
+      # Known values: "American Samoa", "Federated States of Micronesia", "Guam", "Marshall
+      # Islands", "Northern Mariana Islands", "Palau", "Puerto Rico", "United States", "United
+      # States Virgin Islands"
+      def country: () -> String
+      # Known values: "ASM", "FSM", "GUM", "MHL", "MNP", "PLW", "PRI", "USA", "VIR"
+      def country_iso: () -> String
+      # Known values: "AS", "FM", "GU", "MH", "MP", "PR", "PW", "US", "VI"
+      def country_iso_2: () -> String
+      # Known values: "en"
+      def language: () -> String
+      def primary_number: () -> String
+      def secondary_number: () -> String
+      def plus_4_code: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def last_line: () -> String
+      def zip_code: () -> String
+      def zip_plus_4_code: () -> String
+      def update_key_number: () -> String
+      # Known values: "G", "H", "F", "S", "P", "R", "M", ""
+      def record_type_code: () -> String
+      def carrier_route_id: () -> String
+      def street_pre_directional_abbreviation: () -> String
+      def street_name: () -> String
+      def street_suffix_abbreviation: () -> String
+      def street_post_directional_abbreviation: () -> String
+      def building_or_firm_name: () -> String
+      def address_secondary_abbreviation: () -> String
+      # Known values: "A", "B", ""
+      def base_alternate_code: () -> String
+      # Known values: "", "L"
+      def lacs_status_indicator: () -> String
+      # Known values: "", "A", "B", "C", "D", "E", "F", "G"
+      def government_building_indicator: () -> String
+      def state_abbreviation: () -> String
+      def state: () -> String
+      def municipality_city_state_key: () -> String
+      def urbanization_city_state_key: () -> String
+      def preferred_last_line_city_state_key: () -> String
+      def county: () -> String
+      def city: () -> String
+      def city_abbreviation: () -> String
+      def preferred_city: () -> String
+      # Known values: "B", "C", "N", "P", "S", "U", "Y", ""
+      def city_state_name_facility_code: () -> String
+      # Known values: "", "M", "P", "U"
+      def zip_classification_code: () -> String
+      def city_state_mailing_name_indicator: () -> String
+      def carrier_route_rate_sortation: () -> String
+      def finance_number: () -> (String | Float)
+      def congressional_district_number: () -> (String | Float)
+      def county_number: () -> (String | Float)
+    end
+  end
+end

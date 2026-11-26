@@ -1,0 +1,57 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class AbAddress < Model
+      def id: () -> String
+      def country_iso: () -> String
+      # Known values: "ab"
+      def dataset: () -> String
+      # Known values: "en", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de",
+      # "el", "es", "et", "eu", "fi", "fo", "fr", "ga", "gl", "gn", "he", "hi", "hr", "hu", "hy",
+      # "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "lt", "lv", "mk", "mn", "ms", "mt",
+      # "my", "nl", "no", "pl", "pt", "rm", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "ta", "th",
+      # "tr", "uk", "uz", "vi", "wa", "zh"
+      def language: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def line_3: () -> String
+      def premise: () -> String
+      def uprn: () -> String
+      def udprn: () -> Integer
+      def parent_uprn: () -> String
+      def usrn: () -> Integer
+      def toid: () -> String
+      def classification_code: () -> String
+      def eastings: () -> Float
+      def northings: () -> Float
+      def latitude: () -> Float
+      def longitude: () -> Float
+      def single_address_line: () -> String
+      def street_name: () -> String
+      def locality: () -> String
+      def town_name: () -> String
+      def delivery_point_suffix: () -> String
+      def post_town: () -> String
+      def gss_code: () -> String
+      def rpc: () -> Integer
+      def last_update_date: () -> String
+      def island: () -> String
+      # Known values: "I", "U", "D"
+      def change_code: () -> String
+      def building_name: () -> String
+      def building_number: () -> String
+      def sub_building: () -> String
+      def postcode: () -> String
+      def po_box: () -> String
+      def organisation: () -> String
+      def country: () -> String
+      def county: () -> String
+      def district: () -> String
+      def ward: () -> String
+      def traditional_county: () -> String
+      def administrative_county: () -> String
+      def postal_county: () -> String
+    end
+  end
+end

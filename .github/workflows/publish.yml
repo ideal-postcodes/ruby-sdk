@@ -1,0 +1,66 @@
+name: Publish
+
+# Each vX.Y.Z tag on this repository is a release. This workflow builds the tag
+# and pushes it to RubyGems via trusted publishing (no API key): the `ideal_postcodes`
+# gem trusts this file and the `rubygems` environment, so the file keeps its name.
+# A failed push is retried by running this workflow with the tag as input; a
+# version already on RubyGems is skipped.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to publish (e.g. v3.0.0)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: rubygems
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - id: release
+        env:
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          if [[ ! "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]]; then
+            echo "::error::Not a release tag: $TAG"
+            exit 1
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=${BASH_REMATCH[1]}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ steps.release.outputs.tag }}
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "4.0"
+      # Refuse a tag whose version.rb disagrees, so a retry never pushes the wrong version.
+      - env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          actual=$(ruby -e 'puts Gem::Specification.load("ideal_postcodes.gemspec").version')
+          if [[ "$actual" != "$VERSION" ]]; then
+            echo "::error::version.rb is $actual at this tag, expected $VERSION"
+            exit 1
+          fi
+          gem build ideal_postcodes.gemspec
+      - id: published
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          status=$(curl -s -o /dev/null -w '%{http_code}' "https://rubygems.org/api/v2/rubygems/ideal_postcodes/versions/$VERSION.json")
+          echo "exists=$([[ "$status" == 200 ]] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - if: steps.published.outputs.exists == 'false'
+        uses: rubygems/configure-rubygems-credentials@v2.1.0
+      - if: steps.published.outputs.exists == 'false'
+        run: gem push ideal_postcodes-${{ steps.release.outputs.version }}.gem
+      - if: steps.published.outputs.exists == 'true'
+        run: echo "::notice::ideal_postcodes ${{ steps.release.outputs.version }} is already on RubyGems"

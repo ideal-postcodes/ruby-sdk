@@ -1,0 +1,25 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class GbrCleanseMatch < Model
+      def query: () -> String
+      def match: () -> Types::Address
+      def count: () -> Integer
+      def fit: () -> Float
+      def confidence: () -> Float
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def organisation_match: () -> String
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def premise_match: () -> String
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def postcode_match: () -> String
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def thoroughfare_match: () -> String
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def locality_match: () -> String
+      # Known values: "FULL", "PARTIAL", "INCORRECT", "MISSING", "NA"
+      def post_town_match: () -> String
+    end
+  end
+end

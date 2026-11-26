@@ -1,0 +1,97 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class MoisAddress < Model
+      def id: () -> String
+      # Known values: "mois"
+      def dataset: () -> String
+      # Known values: "South Korea"
+      def country: () -> String
+      # Known values: "KOR"
+      def country_iso: () -> String
+      # Known values: "KR"
+      def country_iso_2: () -> String
+      # Known values: "ko"
+      def language: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def city: () -> String
+      def province: () -> String
+      def 법정읍면동명: () -> String
+      def 법정동코드: () -> String
+      def 법정리명: () -> String
+      def 비고1: () -> String
+      def 비고2: () -> String
+      def 변동전도로명주소: () -> String
+      def 변경이력정보: () -> String
+      def 변경이력사유: () -> String
+      def 변경전_도로명주소: () -> String
+      def 변경사유: () -> String
+      def 변경사유코드: () -> String
+      def 층일련번호: () -> String
+      def 층명칭: () -> String
+      def 대표지번여부: () -> String
+      def 대표여부: () -> String
+      def 다량배달처명: () -> String
+      def 동일련번호: () -> String
+      def 동명칭: () -> String
+      def 도로명: () -> String
+      def 도로명_로마자: () -> String
+      def 도로명번호: () -> String
+      def 도로명코드: () -> String
+      def 도로명코드_고시일자: () -> String
+      def 도로명코드_말소일자: () -> String
+      def 읍면동구분: () -> String
+      def 읍면동일련번호: () -> String
+      def 읍면동코드: () -> String
+      def 읍면동명: () -> String
+      def 읍면동명_로마자: () -> String
+      def 건축물대장_건물명: () -> String
+      def 건물본번: () -> String
+      def 건물부번: () -> String
+      def 건물관리번호: () -> String
+      def 기초구역번호: () -> String
+      def 공동주택여부: () -> String
+      def 고시일자: () -> String
+      def 관리번호: () -> String
+      def 행정동코드: () -> String
+      def 행정동명: () -> String
+      def 호일련번호: () -> String
+      def 호명칭: () -> String
+      def 호접미사일련번호: () -> String
+      def 호접미사명칭: () -> String
+      def 이동사유코드: () -> String
+      def 일련번호: () -> String
+      def 지번일련번호: () -> String
+      def 지번본번_번지: () -> String
+      def 지번부번_호: () -> String
+      def 지하구분: () -> String
+      def 지하여부: () -> String
+      def 산여부: () -> String
+      def 상위도로명: () -> String
+      def 상위도로명번호: () -> String
+      def 상세건물명: () -> String
+      def 상세주소_부여여부: () -> String
+      def 상세주소여부: () -> String
+      def 사용여부: () -> String
+      def 시도명: () -> String
+      def 시도명_로마자: () -> String
+      def 시군구_건물명: () -> String
+      def 시군구코드: () -> String
+      def 시군구명: () -> String
+      def 시군구명_로마자: () -> String
+      def 시군구용_건물명: () -> String
+      def 우편일련번호: () -> String
+      def 우편번호: () -> String
+      def 우편번호_일련번호: () -> String
+      def 영문_법정리명: () -> String
+      def 영문읍면동명: () -> String
+      def 영문_법정읍면동명: () -> String
+      def 영문도로명: () -> String
+      def 영문시도명: () -> String
+      def 영문시군구명: () -> String
+    end
+  end
+end

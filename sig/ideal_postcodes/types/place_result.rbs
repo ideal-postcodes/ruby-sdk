@@ -1,0 +1,15 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class PlaceResult < Model
+      def hits: () -> Array[hit]
+
+      type hit = Types::PlaceSuggestion
+
+      private
+
+      def hydrate_hit: (Hash[String, untyped] value) -> hit
+    end
+  end
+end

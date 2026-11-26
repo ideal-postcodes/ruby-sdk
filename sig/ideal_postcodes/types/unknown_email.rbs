@@ -1,0 +1,16 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class UnknownEmail < Model
+      # Known values: "unknown"
+      def result: () -> String
+      def deliverable: () -> nil
+      def disposable: () -> nil
+      def free: () -> nil
+      def role: () -> nil
+      def catchall: () -> nil
+      def suggestions: () -> Array[String]
+    end
+  end
+end

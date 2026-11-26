@@ -1,0 +1,98 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class KadasterAddress < Model
+      def id: () -> String
+      # Known values: "kadaster"
+      def dataset: () -> String
+      # Known values: "Netherlands"
+      def country: () -> String
+      # Known values: "NLD"
+      def country_iso: () -> String
+      # Known values: "NL"
+      def country_iso_2: () -> String
+      def line_1: () -> String
+      # Known values: "nl"
+      def language: () -> String
+      def address: () -> String
+      def identificatie: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def gebruiksdoel: () -> String
+      def oppervlakte: () -> Integer
+      def status: () -> String
+      def geconstateerd: () -> bool
+      def documentdatum: () -> String
+      def documentnummer: () -> String
+      def voorkomenidentificatie: () -> (String | Integer)
+      def begin_geldigheid: () -> String
+      def eind_geldigheid: () -> String
+      def tijdstip_registratie: () -> String
+      def eind_registratie: () -> String
+      def tijdstip_registratie_lv: () -> String
+      def tijdstip_eind_registratie_lv: () -> String
+      def nummeraanduidingen_identificatie: () -> String
+      def nummeraanduidingen_huisnummer: () -> String
+      def nummeraanduidingen_huisnummertoevoeging: () -> String
+      def nummeraanduidingen_huisletter: () -> String
+      def nummeraanduidingen_postcode: () -> String
+      def nummeraanduidingen_type_adresseerbaar_object: () -> String
+      def nummeraanduidingen_status: () -> String
+      def nummeraanduidingen_geconstateerd: () -> bool
+      def nummeraanduidingen_documentdatum: () -> String
+      def nummeraanduidingen_documentnummer: () -> String
+      def nummeraanduidingen_voorkomenidentificatie: () -> (String | Integer)
+      def nummeraanduidingen_begin_geldigheid: () -> String
+      def nummeraanduidingen_eind_geldigheid: () -> String
+      def nummeraanduidingen_tijdstip_registratie: () -> String
+      def nummeraanduidingen_eind_registratie: () -> String
+      def nummeraanduidingen_tijdstip_registratie_lv: () -> String
+      def nummeraanduidingen_tijdstip_eind_registratie_lv: () -> String
+      def pand_identificatie: () -> String
+      def pand_oorspronkelijk_bouwjaar: () -> (String | Integer)
+      def pand_status: () -> String
+      def pand_geconstateerd: () -> bool
+      def pand_documentdatum: () -> String
+      def pand_documentnummer: () -> String
+      def pand_voorkomenidentificatie: () -> (String | Integer)
+      def pand_begin_geldigheid: () -> String
+      def pand_eind_geldigheid: () -> String
+      def pand_tijdstip_registratie: () -> String
+      def pand_eind_registratie: () -> String
+      def pand_tijdstip_registratie_lv: () -> String
+      def pand_tijdstip_eind_registratie_lv: () -> String
+      def openbare_ruimte_identificatie: () -> String
+      def openbare_ruimte_naam: () -> String
+      def openbare_ruimte_type: () -> String
+      def openbare_ruimte_status: () -> String
+      def openbare_ruimte_geconstateerd: () -> bool
+      def openbare_ruimte_documentdatum: () -> String
+      def openbare_ruimte_documentnummer: () -> String
+      def openbare_ruimte_voorkomenidentificatie: () -> (String | Integer)
+      def openbare_ruimte_begin_geldigheid: () -> String
+      def openbare_ruimte_eind_geldigheid: () -> String
+      def openbare_ruimte_tijdstip_registratie: () -> String
+      def openbare_ruimte_eind_registratie: () -> String
+      def openbare_ruimte_tijdstip_registratie_lv: () -> String
+      def openbare_ruimte_tijdstip_eind_registratie_lv: () -> String
+      def openbare_ruimte_verkorte_naam: () -> String
+      def woonplaats_identificatie: () -> String
+      def woonplaats_naam: () -> String
+      def woonplaats_status: () -> String
+      def woonplaats_geconstateerd: () -> bool
+      def woonplaats_documentdatum: () -> String
+      def woonplaats_documentnummer: () -> String
+      def woonplaats_voorkomenidentificatie: () -> (String | Integer)
+      def woonplaats_begin_geldigheid: () -> String
+      def woonplaats_eind_geldigheid: () -> String
+      def woonplaats_tijdstip_registratie: () -> String
+      def woonplaats_eind_registratie: () -> String
+      def woonplaats_tijdstip_registratie_lv: () -> String
+      def woonplaats_tijdstip_eind_registratie_lv: () -> String
+      # Known values: "Drenthe", "Flevoland", "Friesland", "Gelderland", "Groningen", "Limburg",
+      # "Noord-Brabant", "Noord-Holland", "Overijssel", "Utrecht", "Zeeland", "Zuid-Holland", ""
+      def provincie: () -> String
+    end
+  end
+end

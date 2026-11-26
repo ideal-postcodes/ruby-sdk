@@ -1,0 +1,11 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKey < Model
+      def contexts: () -> Array[Types::AvailableContext]
+      def context: () -> String
+      def available: () -> bool
+    end
+  end
+end

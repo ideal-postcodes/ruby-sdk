@@ -1,0 +1,34 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    module NativeRecord
+      type t =
+        Types::PafAddress
+        | Types::MrAddress
+        | Types::NybAddress
+        | Types::PafaAddress
+        | Types::PafwAddress
+        | Types::AbAddress
+        | Types::AbpAddress
+        | Types::UspsAddress
+        | Types::EcadAddress
+        | Types::EcafAddress
+        | Types::HereAddress
+        | Types::GnafAddress
+        | Types::KadasterAddress
+        | Types::KartverketAddress
+        | Types::SdfiAddress
+        | Types::CannarAddress
+        | Types::FodbosaAddress
+        | Types::MoisAddress
+        | Types::UpujpAddress
+        | Types::BevAddress
+        | Types::BanAddress
+        | Types::SwtAddress
+        | Hash[String, untyped]
+
+      def self.from_hash: (Hash[String, untyped]? value) -> t?
+    end
+  end
+end

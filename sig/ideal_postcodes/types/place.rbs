@@ -1,0 +1,29 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Place < Model
+      def id: () -> String
+      # Known values: "geonames"
+      def dataset: () -> String
+      def name: () -> String
+      def descriptive_name: () -> String
+      def country_iso: () -> String
+      # Known values: "en", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de",
+      # "el", "es", "et", "eu", "fi", "fo", "fr", "ga", "gl", "gn", "he", "hi", "hr", "hu", "hy",
+      # "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "lt", "lv", "mk", "mn", "ms", "mt",
+      # "my", "nl", "no", "pl", "pt", "rm", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "ta", "th",
+      # "tr", "uk", "uz", "vi", "wa", "zh"
+      def language: () -> String
+      def longitude: () -> (String | Float)
+      def latitude: () -> (String | Float)
+      def native: () -> native?
+
+      type native = Types::GeonamesPlace | Hash[String, untyped]
+
+      private
+
+      def hydrate_native: (Hash[String, untyped] value) -> native
+    end
+  end
+end

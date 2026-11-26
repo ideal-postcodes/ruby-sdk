@@ -1,0 +1,27 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class NybAddress < Model
+      # Known values: "nyb"
+      def dataset: () -> String
+      def postcode: () -> String
+      def post_town: () -> String
+      def dependant_locality: () -> String
+      def double_dependant_locality: () -> String
+      def thoroughfare: () -> String
+      def dependant_thoroughfare: () -> String
+      def building_number: () -> String
+      def building_name: () -> String
+      def sub_building_name: () -> String
+      def department_name: () -> String
+      def organisation_name: () -> String
+      def udprn: () -> Integer
+      # Known values: "S", "L", ""
+      def postcode_type: () -> String
+      def su_organisation_indicator: () -> String
+      def delivery_point_suffix: () -> String
+      def po_box: () -> String
+    end
+  end
+end

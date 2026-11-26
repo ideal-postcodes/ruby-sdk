@@ -1,0 +1,12 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class LicenseeDailyUsage < Model
+      def limit: () -> Integer?
+      def count: () -> Integer
+      def updatedAt: () -> String
+      alias updated_at updatedAt
+    end
+  end
+end

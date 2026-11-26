@@ -1,0 +1,13 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKeyNotifications < Model
+      def emails: () -> Array[String]
+      def enabled: () -> bool
+      def balance_threshold: () -> Integer?
+      def no_balance: () -> bool
+      def limit_reached: () -> bool
+    end
+  end
+end

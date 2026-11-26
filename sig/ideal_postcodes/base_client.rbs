@@ -1,0 +1,40 @@
+module IdealPostcodes
+  class BaseClient
+    DEFAULT_BASE_URL: String
+
+    def initialize: (
+      api_key: String,
+      ?management_key: String?,
+      ?base_url: String,
+      ?timeout: Numeric,
+      ?user_agent: String?,
+      ?transport: _Transport?
+    ) -> void
+
+    def inspect: () -> String
+
+    private
+
+    def request: (
+      String method,
+      String template,
+      Symbol auth,
+      ?path: Hash[String, untyped],
+      ?query: Hash[String, untyped],
+      ?body: Hash[String, untyped]?,
+      ?response: singleton(Model)?
+    ) -> untyped
+
+    def request_headers: (Symbol auth, singleton(Model)? response) -> Hash[String, String]
+
+    def credential: (Symbol auth) -> String?
+
+    def url: (String template, Hash[String, untyped] path, Hash[String, untyped] query) -> String
+
+    def query_value: (untyped value) -> String
+
+    def escape: (untyped value) -> String
+
+    def decode: (Response result) -> Hash[String, untyped]
+  end
+end

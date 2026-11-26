@@ -1,0 +1,28 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class GbrCleanseNoMatch < Model
+      def query: () -> String
+      def match: () -> Hash[String, untyped]?
+      # Known values: 0
+      def count: () -> Integer
+      # Known values: 0
+      def fit: () -> Integer
+      # Known values: 0
+      def confidence: () -> Integer
+      # Known values: "NO_MATCH"
+      def organisation_match: () -> String
+      # Known values: "NO_MATCH"
+      def premise_match: () -> String
+      # Known values: "NO_MATCH"
+      def postcode_match: () -> String
+      # Known values: "NO_MATCH"
+      def thoroughfare_match: () -> String
+      # Known values: "NO_MATCH"
+      def locality_match: () -> String
+      # Known values: "NO_MATCH"
+      def post_town_match: () -> String
+    end
+  end
+end

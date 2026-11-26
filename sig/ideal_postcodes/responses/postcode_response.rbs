@@ -1,0 +1,16 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Responses
+    class PostcodeResponse < Model
+      def result: () -> Array[Types::AddressListItem]
+      # Known values: 2000
+      def code: () -> Integer
+      # Known values: "Success"
+      def message: () -> String
+      def page: () -> Integer
+      def limit: () -> Integer
+      def total: () -> Integer
+    end
+  end
+end

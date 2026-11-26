@@ -1,0 +1,17 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Licensee < Model
+      def id: () -> String
+      def key: () -> String
+      def createdAt: () -> String
+      alias created_at createdAt
+      def name: () -> String
+      def address: () -> String
+      def postcode: () -> String
+      def whitelist: () -> Array[String]
+      def daily: () -> Types::LicenseeDailyUsage
+    end
+  end
+end

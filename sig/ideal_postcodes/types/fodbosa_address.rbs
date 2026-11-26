@@ -1,0 +1,43 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class FodbosaAddress < Model
+      def id: () -> String
+      # Known values: "fodbosa"
+      def dataset: () -> String
+      # Known values: "Belgium"
+      def country: () -> String
+      # Known values: "BEL"
+      def country_iso: () -> String
+      # Known values: "BE"
+      def country_iso_2: () -> String
+      # Known values: "de", "fr", "nl"
+      def language: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def epsg_31370_x: () -> String
+      def epsg_31370_y: () -> String
+      def epsg_4326_lat: () -> String
+      def epsg_4326_lon: () -> String
+      def address_id: () -> String
+      def box_number: () -> String
+      def house_number: () -> String
+      def municipality_id: () -> String
+      def municipality_name_de: () -> String
+      def municipality_name_fr: () -> String
+      def municipality_name_nl: () -> String
+      def postcode: () -> String
+      def postname_fr: () -> String
+      def postname_nl: () -> String
+      def street_id: () -> String
+      def streetname_de: () -> String
+      def streetname_fr: () -> String
+      def streetname_nl: () -> String
+      def region_code: () -> String
+      def status: () -> String
+    end
+  end
+end

@@ -1,0 +1,104 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class GnafAddress < Model
+      def id: () -> String
+      # Known values: "gnaf"
+      def dataset: () -> String
+      # Known values: "Australia", "Cocos (Keeling) Islands", "Christmas Island", "Norfolk Island"
+      def country: () -> String
+      # Known values: "AUS", "CCK", "CXR", "NFK"
+      def country_iso: () -> String
+      # Known values: "AU", "CC", "CX", "NF"
+      def country_iso_2: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      # Known values: "en"
+      def language: () -> String
+      def address: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def address_detail_pid: () -> String
+      def date_created: () -> String
+      def date_last_modified: () -> String
+      def date_retired: () -> String
+      def building_name: () -> String
+      def lot_number_prefix: () -> String
+      def lot_number: () -> String
+      def lot_number_suffix: () -> String
+      def flat_type_code: () -> String
+      def flat_number_prefix: () -> String
+      def flat_number: () -> (String | Integer)
+      def flat_number_suffix: () -> String
+      def level_type_code: () -> String
+      def level_number_prefix: () -> String
+      def level_number: () -> (String | Integer)
+      def level_number_suffix: () -> String
+      def number_first_prefix: () -> String
+      def number_first: () -> (String | Integer)
+      def number_first_suffix: () -> String
+      def number_last_prefix: () -> String
+      def number_last: () -> (String | Integer)
+      def number_last_suffix: () -> String
+      def street_locality_pid: () -> String
+      def alias_principal: () -> String
+      def postcode: () -> String
+      def private_street: () -> String
+      def legal_parcel_id: () -> String
+      def confidence: () -> (String | Integer)
+      def level_geocoded_code: () -> Integer
+      def primary_secondary: () -> String
+      def alias_type_code: () -> String
+      def geocode_type_code: () -> String
+      def default_latitude: () -> (String | Float)
+      def default_longitude: () -> (String | Float)
+      def address_change_type_code: () -> String
+      def mb_2016_match_code: () -> String
+      def mb_2021_match_code: () -> String
+      def address_type: () -> String
+      def address_site_name: () -> String
+      def geocode_site_name: () -> String
+      def site_geocode_type_code: () -> String
+      def reliability_code: () -> String
+      def site_boundary_extent: () -> String
+      def site_planimetric_accuracy: () -> String
+      def elevation: () -> String
+      def site_longitude: () -> String
+      def site_latitude: () -> String
+      def geocode_type_priority_order: () -> (String | Integer)
+      def site_geocode_priority_order: () -> String
+      def locality_name: () -> String
+      def primary_postcode: () -> String
+      def locality_class_code: () -> String
+      def locality_gnaf_reliability_code: () -> (String | Integer)
+      def locality_alias_name: () -> String
+      def locality_alias_postcode: () -> String
+      def locality_alias_type_code: () -> String
+      def locality_planimetric_accuracy: () -> (String | Integer)
+      def locality_latitude: () -> (String | Float)
+      def locality_longitude: () -> (String | Float)
+      def mb_2016_code: () -> String
+      def mb_2021_code: () -> String
+      def ps_join_type_code: () -> String
+      def state_name: () -> String
+      def state_abbreviation: () -> String
+      def street_class_code: () -> String
+      def street_name: () -> String
+      def street_type_code: () -> String
+      def street_suffix_code: () -> String
+      def gnaf_street_confidence: () -> (String | Integer)
+      def street_locality_gnaf_reliability_code: () -> (String | Integer)
+      def street_locality_alias_street_name: () -> String
+      def street_locality_alias_street_type_code: () -> String
+      def street_locality_alias_street_suffix_code: () -> String
+      def street_locality_alias_type_code: () -> String
+      def street_locality_boundary_extent: () -> (String | Integer)
+      def street_locality_planimetric_accuracy: () -> (String | Integer)
+      def street_locality_latitude: () -> (String | Float)
+      def street_locality_longitude: () -> (String | Float)
+      def street_type_name: () -> String
+      def street_locality_alias_street_type_name: () -> String
+    end
+  end
+end

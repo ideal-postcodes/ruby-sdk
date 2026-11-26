@@ -1,0 +1,57 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class SwtAddress < Model
+      def id: () -> String
+      # Known values: "swt"
+      def dataset: () -> String
+      # Known values: "Switzerland", "Liechtenstein"
+      def country: () -> String
+      # Known values: "CHE", "LIE"
+      def country_iso: () -> String
+      # Known values: "CH", "LI"
+      def country_iso_2: () -> String
+      # Known values: "de", "fr", "it", "rm"
+      def language: () -> String
+      def canton: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def adr_egaid: () -> Integer
+      def str_esid: () -> Integer
+      def bdg_egid: () -> Integer
+      def adr_edid: () -> Integer
+      def stn_label: () -> String
+      def adr_number: () -> String
+      def bdg_category: () -> String
+      def bdg_name: () -> String
+      def zip_label: () -> String
+      def com_fosnr: () -> Integer
+      def com_name: () -> String
+      def com_canton: () -> String
+      def adr_status: () -> String
+      def adr_official: () -> bool
+      def adr_modified: () -> String
+      def adr_easting: () -> String
+      def adr_northing: () -> String
+      def str_type: () -> String
+      def str_status: () -> String
+      def str_official: () -> bool
+      def str_modified: () -> String
+      def str_easting: () -> String
+      def str_northing: () -> String
+      def ortschaftsname: () -> String
+      def plz4: () -> String
+      def zusatzziffer: () -> String?
+      def zip_id: () -> Integer?
+      def gemeindename: () -> String?
+      def bfs_nr: () -> Integer?
+      def kantonskürzel: () -> String
+      def sprache: () -> String?
+      def validity: () -> String?
+    end
+  end
+end

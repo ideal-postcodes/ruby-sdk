@@ -1,0 +1,108 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class SdfiAddress < Model
+      def id: () -> String
+      # Known values: "sdfi"
+      def dataset: () -> String
+      # Known values: "Denmark"
+      def country: () -> String
+      # Known values: "DNK"
+      def country_iso: () -> String
+      # Known values: "DK"
+      def country_iso_2: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      # Known values: "da"
+      def language: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def adresse_id: () -> String
+      def kvhx: () -> String
+      def kvh: () -> String
+      def adgangsadresse: () -> bool
+      def status: () -> String
+      def darstatus: () -> String
+      def oprettet: () -> String
+      def ændret: () -> String
+      def ikrafttrædelse: () -> String
+      def nedlagt: () -> String
+      def vejkode: () -> String
+      def vejnavn: () -> String
+      def adresseringsvejnavn: () -> String
+      def husnr: () -> String
+      def etage: () -> String
+      def dør: () -> String
+      def supplerendebynavn_dagi_id: () -> String
+      def supplerendebynavn: () -> String
+      def postnr: () -> String
+      def postnrnavn: () -> String
+      def stormodtagerpostnr: () -> String
+      def stormodtagerpostnrnavn: () -> String
+      def betegnelse: () -> String
+      def adressepunktændringsdato: () -> String
+      def etrs89koordinat_øst: () -> String
+      def etrs89koordinat_nord: () -> String
+      def wgs84koordinat_bredde: () -> (String | Float)
+      def wgs84koordinat_længde: () -> (String | Float)
+      def højde: () -> String
+      def nøjagtighed: () -> String
+      def kilde: () -> String
+      def tekniskstandard: () -> String
+      def tekstretning: () -> String
+      def ddkn_m100: () -> String
+      def ddkn_km1: () -> String
+      def ddkn_km10: () -> String
+      def kommunekode: () -> String
+      def kommunenavn: () -> String
+      def landsdelsnuts3: () -> String
+      def landsdelsnavn: () -> String
+      def regionskode: () -> String
+      def regionsnavn: () -> String
+      def afstemningsområdenummer: () -> String
+      def afstemningsområdenavn: () -> String
+      def menighedsrådsafstemningsområdenummer: () -> String
+      def menighedsrådsafstemningsområdenavn: () -> String
+      def opstillingskredskode: () -> String
+      def opstillingskredsnavn: () -> String
+      def storkredsnummer: () -> String
+      def storkredsnavn: () -> String
+      def valglandsdelsbogstav: () -> String
+      def valglandsdelsnavn: () -> String
+      def sognekode: () -> String
+      def sognenavn: () -> String
+      def politikredskode: () -> String
+      def politikredsnavn: () -> String
+      def retskredskode: () -> String
+      def retskredsnavn: () -> String
+      def jordstykke_ejerlavkode: () -> String
+      def jordstykke_ejerlavnavn: () -> String
+      def jordstykke_matrikelnr: () -> String
+      def jordstykke_esrejendomsnr: () -> String
+      def ejerlavkode: () -> String
+      def ejerlavnavn: () -> String
+      def matrikelnr: () -> String
+      def esrejendomsnr: () -> String
+      def zone: () -> String
+      def brofast: () -> bool
+      def adgangsadresseid: () -> String
+      def adgangspunktid: () -> String
+      def navngivenvej_id: () -> String
+      def adgangsadresse_status: () -> String
+      def adgangsadresse_darstatus: () -> String
+      def adgangsadresse_oprettet: () -> String
+      def adgangsadresse_ændret: () -> String
+      def adgangsadresse_ikrafttrædelse: () -> String
+      def adgangsadresse_nedlagt: () -> String
+      def vejpunkt_id: () -> String
+      def vejpunkt_ændret: () -> String
+      def vejpunkt_kilde: () -> String
+      def vejpunkt_nøjagtighed: () -> String
+      def vejpunkt_tekniskstandard: () -> String
+      def vejpunkt_x: () -> String
+      def vejpunkt_y: () -> String
+    end
+  end
+end

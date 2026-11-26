@@ -1,0 +1,9 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ConfigsResult < Model
+      def configs: () -> Array[Types::Config]
+    end
+  end
+end

@@ -1,0 +1,13 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class UkAddressSuggestion < Model
+      def id: () -> String
+      def suggestion: () -> String
+      def udprn: () -> Integer
+      def umprn: () -> Integer?
+      def urls: () -> Types::UkAddressSuggestionUrls
+    end
+  end
+end

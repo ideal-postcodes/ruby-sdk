@@ -1,0 +1,22 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class ApiKeyDetails < Model
+      def name: () -> String
+      def contexts: () -> Array[Types::AvailableContext]
+      def lookups_remaining: () -> Integer
+      def daily_limit: () -> Types::ApiKeyDailyLimit
+      def monthly_limit: () -> Types::ApiKeyMonthlyLimit
+      def individual_limit: () -> Types::ApiKeyIndividualLimit
+      def allowed_urls: () -> Array[String]
+      def redact_days: () -> Integer
+      def notifications: () -> Types::ApiKeyNotifications
+      def datasets: () -> Types::ApiKeyDatasets
+      def automated_topups: () -> Types::ApiKeyAutomatedTopup
+      def current_purchases: () -> Array[Types::ApiKeyCurrentPurchase]
+      def ip_forwarding: () -> bool
+      def premier_support: () -> bool
+    end
+  end
+end

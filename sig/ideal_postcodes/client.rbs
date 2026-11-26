@@ -1,0 +1,35 @@
+module IdealPostcodes
+  class Client < BaseClient
+    include Operations
+
+    class PostcodeLookup
+      attr_reader found: bool
+      attr_reader addresses: Array[Types::AddressListItem]
+      attr_reader suggestions: Array[String]
+      attr_reader total: Integer
+
+      def initialize: (
+        found: bool,
+        addresses: Array[Types::AddressListItem],
+        suggestions: Array[String],
+        total: Integer
+      ) -> void
+
+      def found?: () -> bool
+    end
+
+    def lookup: (
+      String postcode,
+      ?filter: (String | Array[String])?,
+      ?page: Integer?,
+      ?tags: (String | Array[String])?,
+      ?remove_organisation: String?,
+      ?dataset: Array[String]?,
+      ?context: String?
+    ) -> PostcodeLookup
+
+    private
+
+    def suggestions: (untyped body) -> Array[String]
+  end
+end

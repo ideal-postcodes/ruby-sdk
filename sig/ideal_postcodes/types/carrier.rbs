@@ -1,0 +1,14 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class Carrier < Model
+      def network_code: () -> String?
+      def name: () -> String?
+      def country: () -> String?
+      # Known values: "mobile", "landline", "landline_premium", "landline_tollfree", "virtual",
+      # "unknown", "pager", "mobile_or_landline", "shared_cost", "uan", "voicemail"
+      def network_type: () -> String?
+    end
+  end
+end

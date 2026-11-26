@@ -1,0 +1,39 @@
+module IdealPostcodes
+  class Request
+    attr_reader http_method: String
+    attr_reader url: String
+    attr_reader headers: Hash[String, String]
+    attr_reader body: String?
+
+    def initialize: (http_method: String, url: String, headers: Hash[String, String], body: String?) -> void
+  end
+
+  class Response
+    attr_reader status: Integer
+    attr_reader headers: Hash[String, String]
+    attr_reader body: String
+
+    def initialize: (status: Integer, headers: Hash[String, String], body: String) -> void
+  end
+
+  # Anything that sends a Request and returns a Response.
+  interface _Transport
+    def call: (Request request) -> Response
+  end
+
+  class HttpTransport
+    include _Transport
+
+    FAILURES: Array[singleton(Exception)]
+
+    def initialize: (?timeout: Numeric) -> void
+
+    private
+
+    def convert: (untyped response) -> Response
+
+    def options: (untyped uri) -> Hash[Symbol, untyped]
+
+    def build: (Request request, untyped uri) -> untyped
+  end
+end

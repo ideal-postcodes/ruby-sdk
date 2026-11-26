@@ -1,0 +1,37 @@
+module IdealPostcodes
+  class Model
+    def self.from_hash: (Hash[String, untyped]? hash) -> instance?
+
+    def initialize: (Hash[String, untyped] hash) -> void
+
+    def to_h: () -> Hash[String, untyped]
+
+    def []: (String key) -> untyped
+
+    def ==: (untyped other) -> bool
+
+    alias eql? ==
+
+    def hash: () -> Integer
+
+    def inspect: () -> String
+
+    private
+
+    def read: [T] (String key) { (untyped) -> T } -> T?
+  end
+
+  module Union
+    type rule = [untyped, Hash[String, Array[untyped]], Array[String]]
+
+    def self.hydrate: (Hash[String, untyped] value, Array[rule] rules, ?untyped fallback) -> untyped
+
+    private
+
+    def self.matches?: (
+      Hash[String, untyped] value,
+      Hash[String, Array[untyped]] match,
+      Array[String] required
+    ) -> bool
+  end
+end

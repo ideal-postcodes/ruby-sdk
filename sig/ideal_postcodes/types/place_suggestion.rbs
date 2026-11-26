@@ -1,0 +1,12 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class PlaceSuggestion < Model
+      def id: () -> String
+      def name: () -> String
+      def descriptive_name: () -> String
+      def country_iso: () -> String
+    end
+  end
+end

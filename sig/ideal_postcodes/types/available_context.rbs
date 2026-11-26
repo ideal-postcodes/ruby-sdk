@@ -1,0 +1,13 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class AvailableContext < Model
+      def iso_3: () -> String
+      def iso_2: () -> String
+      def description: () -> String
+      def emoji: () -> String
+      def rgeo: () -> bool
+    end
+  end
+end

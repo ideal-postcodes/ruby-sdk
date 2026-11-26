@@ -1,0 +1,67 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class BevAddress < Model
+      def id: () -> String
+      # Known values: "bev"
+      def dataset: () -> String
+      # Known values: "Austria"
+      def country: () -> String
+      # Known values: "AUT"
+      def country_iso: () -> String
+      # Known values: "AT"
+      def country_iso_2: () -> String
+      # Known values: "de"
+      def language: () -> String
+      def address: () -> String
+      def line_1: () -> String
+      def line_2: () -> String
+      def latitude: () -> (String | Float)
+      def longitude: () -> (String | Float)
+      def adrcd: () -> String
+      def kgnr: () -> String
+      def gkz: () -> String
+      def okz: () -> String
+      def plz: () -> String
+      def skz: () -> String
+      def zaehlsprengel: () -> String
+      def hausnrtext: () -> String
+      def hausnrzahl1: () -> Integer
+      def hausnrbuchstabe1: () -> String
+      def hausnrverbindung1: () -> String
+      def hausnrzahl2: () -> (String | Integer)
+      def hausnrbuchstabe2: () -> String
+      def hausnrbereich: () -> String
+      def hnr_adr_zusammen: () -> String
+      def gnradresse: () -> Integer
+      def hofname: () -> String
+      def rw: () -> String
+      def hw: () -> String
+      def epsg: () -> Integer
+      def quelladresse: () -> String
+      def bestimmungsart: () -> String
+      def subcd: () -> String
+      def objektnummer: () -> String
+      def objfunktkennziffer: () -> String
+      def hauptadresse: () -> Integer
+      def hausnrverbindung2: () -> String
+      def hausnrzahl3: () -> (String | Integer)
+      def hausnrbuchstabe3: () -> String
+      def hausnrverbindung3: () -> String
+      def hausnrzahl4: () -> (String | Integer)
+      def hausnrbuchstabe4: () -> String
+      def hausnrgebaeudebez: () -> String
+      def hnr_geb_zusammen: () -> String
+      def eigenschaft: () -> String
+      def gemeindename: () -> String
+      def ortsname: () -> String
+      def strassenname: () -> String
+      def strassennamenzusatz: () -> String
+      def szusadrbest: () -> Integer
+      def zustellort: () -> String
+      def zustellort_id: () -> String
+      def zaehlsprengelname: () -> String
+    end
+  end
+end
