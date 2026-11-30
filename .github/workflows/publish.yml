@@ -3,7 +3,8 @@ name: Publish
 # Each vX.Y.Z tag on this repository is a release. This workflow builds the tag
 # and pushes it to RubyGems via trusted publishing (no API key): the `ideal_postcodes`
 # gem trusts this file and the `rubygems` environment, so the file keeps its name.
-# A failed push is retried by running this workflow with the tag as input; a
+# A failed push is retried by running this workflow on the tag (`--ref vX.Y.Z`,
+# which the environment requires) with the tag as input; a
 # version already on RubyGems is skipped.
 
 on:
@@ -59,7 +60,7 @@ jobs:
           status=$(curl -s -o /dev/null -w '%{http_code}' "https://rubygems.org/api/v2/rubygems/ideal_postcodes/versions/$VERSION.json")
           echo "exists=$([[ "$status" == 200 ]] && echo true || echo false)" >> "$GITHUB_OUTPUT"
       - if: steps.published.outputs.exists == 'false'
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
       - if: steps.published.outputs.exists == 'false'
         run: gem push ideal_postcodes-${{ steps.release.outputs.version }}.gem
       - if: steps.published.outputs.exists == 'true'
