@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2 (2026-11-30)
+
+### Bug Fixes
+
+* Drop the other brand from the 3.0.1 changelog
+
 ## 3.0.1 (2026-11-26)
 
 ### Bug Fixes
