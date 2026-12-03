@@ -1,3 +1,5 @@
+<img src="https://docs.ideal-postcodes.co.uk/img/sdks/ruby.webp" alt="" width="72">
+
 # Ideal Postcodes Ruby SDK
 
 Calls to the Ideal Postcodes API from Ruby 3.3 or later, with no runtime dependencies.

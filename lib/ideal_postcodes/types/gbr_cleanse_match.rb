@@ -25,7 +25,7 @@ module IdealPostcodes
       # in your query against the matching address elements. It does not incorporate elements you
       # have not presented in the score. A partial address (e.g. 12 Pye Green Road) will have a fit
       # of 1 even though it is missing post town and postcode. Its confidence score will be less
-      # than 1 however because it is missing some crucial elements.
+      # than 1, however, because it is missing some crucial elements.
       #
       # @return [Float]
       def fit = @hash["fit"]

@@ -11,7 +11,7 @@ module IdealPostcodes
     # UK Address Suggestions will return a UDPRN attribute if it references a deliverable endpoint
     # found on Royal Mail's Postcode Address File dataset.
     #
-    # UK Address Suggestion will return a UMPRN if it references a multiple occupancy premise found
+    # UK Address Suggestions will return a UMPRN if it references a multiple occupancy premise found
     # on Royal Mail's Multiple Residence dataset.
     class UkAddressSuggestion < Model
       # Globally unique internally generated identifier for an address

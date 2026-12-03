@@ -5,7 +5,7 @@ module IdealPostcodes
     class AutocompleteResult < Model
       def hits: () -> Array[hit]
 
-      type hit = Types::AddressSuggestion | Types::UkAddressSuggestion
+      type hit = Types::UkAddressSuggestion | Types::AddressSuggestion
 
       private
 
