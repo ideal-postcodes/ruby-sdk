@@ -17,7 +17,7 @@ module IdealPostcodes
     # @param filter [String, Array<String>] Restrict Result Fields
     # @param page [Integer] Page
     # @param tags [String, Array<String>] Tags
-    # @param remove_organisation [String] Remove Organisation
+    # @param remove_organisation [Boolean, String] Remove Organisation
     # @param dataset [Array<String>] Filter by Dataset
     # @param context [String] Context
     # @return [Responses::PostcodeResponse]
@@ -209,7 +209,7 @@ module IdealPostcodes
     #
     # @param query [String] Freeform address input to cleanse
     # @param tags [String, Array<String>] Tags
-    # @param remove_organisation [String] Remove Organisation
+    # @param remove_organisation [Boolean, String] Remove Organisation
     # @param context [String] Identify the country of the address to cleanse. Defaults to UK (GBR)
     # @param postcode [String] Optionally specify the postal code for the address.
     # @param post_town [String] Optionally specify the city or town of the address.
@@ -254,7 +254,7 @@ module IdealPostcodes
     # @param context [String] Context
     # @param limit [Integer] Limit
     # @param bias_lonlat [String] Bias by Geolocation
-    # @param bias_ip [String] Bias by Geolocation of IP
+    # @param bias_ip [Boolean, String] Bias by Geolocation of IP
     # @param box [String, Array<String>] Filter by Bounding Box
     # @param postcode_outward [String] Filter by Outward Code
     # @param postcode [String] Filter by postcode Restrict result set to matching postcodes only.
@@ -288,8 +288,8 @@ module IdealPostcodes
     # @param bias_city [String] Bias by city
     # @param bias_state [String] Bias by state
     # @param bias_state_code [String] Bias by state code
-    # @param is_pobox [String] Filter by PO Box
-    # @param is_business [String] Filter by business address
+    # @param is_pobox [Boolean, String] Filter by PO Box
+    # @param is_business [Boolean, String] Filter by business address
     # @return [Responses::AutocompleteResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/find-address
     def find_address(
@@ -384,7 +384,7 @@ module IdealPostcodes
     #
     # @param address [String] ID of address suggestion
     # @param tags [String, Array<String>] Tags
-    # @param remove_organisation [String] Remove Organisation
+    # @param remove_organisation [Boolean, String] Remove Organisation
     # @return [Responses::GbrResolveAddressResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/resolve-address
     def resolve_address(address, tags: nil, remove_organisation: nil)
@@ -432,7 +432,7 @@ module IdealPostcodes
     # @param bias_country [String] Bias by Country
     # @param bias_lonlat [String] Bias by Geolocation
     # @param tags [String, Array<String>] Tags
-    # @param remove_organisation [String] Remove Organisation
+    # @param remove_organisation [Boolean, String] Remove Organisation
     # @param dataset [Array<String>] Filter by Dataset
     # @return [Responses::AddressResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/addresses
@@ -507,13 +507,13 @@ module IdealPostcodes
     # Returns place suggestions for a query, ranked by relevance. Places cover countries,
     # administrative areas, capitals and other administrative seats.
     #
-    # @param query [String] Specifies the place to query. Can be shortened to `q=`
+    # @param query [String] Specifies the place to query. `q` is accepted as an alias.
     # @param country_iso [String, Array<String>] Filter by Country
-    # @param bias_country_iso [String, Array<String>] Bias by Country Bias by country ISO code. Uses
-    #   3 letter country code (ISO 3166-1) standard. Bias by multiple countries with a comma
-    #   separated list. E.g. `GBR,IRL`
+    # @param bias_country_iso [String, Array<String>] Bias by country ISO code Boost addresses in
+    #   the given country, as a 3 letter ISO 3166-1 code. Bias by multiple countries with a
+    #   comma-separated list, e.g. `GBR,IRL`.
     # @param bias_lonlat [String] Bias by Geolocation
-    # @param bias_ip [String] Bias by Geolocation of IP
+    # @param bias_ip [Boolean, String] Bias by Geolocation of IP
     # @return [Responses::PlaceResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/find-place
     def find_place(
@@ -568,7 +568,7 @@ module IdealPostcodes
     # @param starting_after [String] ID of the licensee after which to list results. Pass the `id`
     #   of the last licensee on the previous page.
     # @param limit [Integer] Limit
-    # @param query [String] Filter results by licensee name. Can be shortened to `q=`
+    # @param query [String] Filter results by licensee name. `q` is accepted as an alias.
     # @return [Responses::LicenseesResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/list-licensees
     def list_licensees(key, starting_after: nil, limit: nil, query: nil)
@@ -848,8 +848,8 @@ module IdealPostcodes
     # @param query [String] Specifies the phone number to validate. Phone number must include a
     #   country code in an acceptable format. For instance, UK phone numbers should be prefixed with
     #   `+44`, `44` or `0044`.
-    # @param current_carrier [String] When set to `true`, the API retrieves and populates the
-    #   current network of the phone number.
+    # @param current_carrier [Boolean, String] When set to `true`, the API retrieves and populates
+    #   the current network of the phone number.
     # @param tags [String, Array<String>] Tags
     # @return [Responses::PhoneNumberResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/phone-number-validation

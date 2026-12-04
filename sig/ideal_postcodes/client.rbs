@@ -23,7 +23,7 @@ module IdealPostcodes
       ?filter: (String | Array[String])?,
       ?page: Integer?,
       ?tags: (String | Array[String])?,
-      ?remove_organisation: String?,
+      ?remove_organisation: (bool | String)?,
       ?dataset: Array[String]?,
       ?context: String?
     ) -> PostcodeLookup

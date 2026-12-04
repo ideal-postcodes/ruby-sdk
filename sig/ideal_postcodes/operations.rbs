@@ -20,7 +20,7 @@ module IdealPostcodes
       ?filter: (String | Array[String])?,
       ?page: Integer?,
       ?tags: (String | Array[String])?,
-      ?remove_organisation: String?,
+      ?remove_organisation: (bool | String)?,
       ?dataset: Array[String]?,
       ?context: String?
     ) -> Responses::PostcodeResponse
@@ -55,7 +55,7 @@ module IdealPostcodes
     def address_cleanse: (
       query: String,
       ?tags: (String | Array[String])?,
-      ?remove_organisation: String?,
+      ?remove_organisation: (bool | String)?,
       ?context: String?,
       ?postcode: String?,
       ?post_town: String?,
@@ -68,7 +68,7 @@ module IdealPostcodes
       ?context: String?,
       ?limit: Integer?,
       ?bias_lonlat: String?,
-      ?bias_ip: String?,
+      ?bias_ip: (bool | String)?,
       ?box: (String | Array[String])?,
       ?postcode_outward: String?,
       ?postcode: String?,
@@ -98,14 +98,14 @@ module IdealPostcodes
       ?bias_city: String?,
       ?bias_state: String?,
       ?bias_state_code: String?,
-      ?is_pobox: String?,
-      ?is_business: String?
+      ?is_pobox: (bool | String)?,
+      ?is_business: (bool | String)?
     ) -> Responses::AutocompleteResponse
 
     def resolve_address: (
       String address,
       ?tags: (String | Array[String])?,
-      ?remove_organisation: String?
+      ?remove_organisation: (bool | String)?
     ) -> Responses::GbrResolveAddressResponse
 
     def addresses: (
@@ -134,7 +134,7 @@ module IdealPostcodes
       ?bias_country: String?,
       ?bias_lonlat: String?,
       ?tags: (String | Array[String])?,
-      ?remove_organisation: String?,
+      ?remove_organisation: (bool | String)?,
       ?dataset: Array[String]?
     ) -> Responses::AddressResponse
 
@@ -143,7 +143,7 @@ module IdealPostcodes
       ?country_iso: (String | Array[String])?,
       ?bias_country_iso: (String | Array[String])?,
       ?bias_lonlat: String?,
-      ?bias_ip: String?
+      ?bias_ip: (bool | String)?
     ) -> Responses::PlaceResponse
 
     def resolve_place: (
@@ -200,7 +200,7 @@ module IdealPostcodes
 
     def phone_number_validation: (
       query: String,
-      ?current_carrier: String?,
+      ?current_carrier: (bool | String)?,
       ?tags: (String | Array[String])?
     ) -> Responses::PhoneNumberResponse
   end

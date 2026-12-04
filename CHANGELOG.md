@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.4 (2026-12-04)
+
+### Bug Fixes
+
+* Export the SDK audit spec fixes
+* Ruby SDK audit findings from 2026-12-02
+
 ## 3.0.3 (2026-12-03)
 
 ### Bug Fixes
