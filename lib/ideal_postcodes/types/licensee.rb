@@ -41,7 +41,7 @@ module IdealPostcodes
       # A list of allowed URLs. An empty list disables the check.
       #
       # @return [Array<String>]
-      def whitelist = @hash["whitelist"]
+      def whitelist = read_list("whitelist")
 
       # @return [Types::LicenseeDailyUsage]
       def daily = read("daily") { |v| Types::LicenseeDailyUsage.from_hash(v) }

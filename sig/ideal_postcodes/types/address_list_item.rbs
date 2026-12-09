@@ -154,7 +154,7 @@ module IdealPostcodes
 
       private
 
-      def hydrate_native: (Hash[String, untyped] value) -> native
+      def hydrate_native: (untyped value) -> untyped
     end
   end
 end

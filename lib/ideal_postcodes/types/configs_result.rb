@@ -9,7 +9,7 @@ module IdealPostcodes
     # List of configurations
     class ConfigsResult < Model
       # @return [Array<Types::Config>]
-      def configs = read("configs") { |v| v.map { |item| Types::Config.from_hash(item) } }
+      def configs = read_list("configs") { |item| Types::Config.from_hash(item) }
     end
   end
 end

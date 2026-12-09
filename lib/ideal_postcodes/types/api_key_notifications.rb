@@ -9,7 +9,7 @@ module IdealPostcodes
       # A list of email addresses designated by you to receive notifications about this key.
       #
       # @return [Array<String>]
-      def emails = @hash["emails"]
+      def emails = read_list("emails")
 
       # Indicates whether email notifications are enabled.
       #

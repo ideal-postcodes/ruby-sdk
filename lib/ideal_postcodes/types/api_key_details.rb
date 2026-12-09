@@ -14,9 +14,7 @@ module IdealPostcodes
       # A list of available contexts for a key
       #
       # @return [Array<Types::AvailableContext>]
-      def contexts
-        read("contexts") { |v| v.map { |item| Types::AvailableContext.from_hash(item) } }
-      end
+      def contexts = read_list("contexts") { |item| Types::AvailableContext.from_hash(item) }
 
       # @return [Integer]
       def lookups_remaining = @hash["lookups_remaining"]
@@ -41,7 +39,7 @@ module IdealPostcodes
       # A list of allowed URLs. An empty list disables the check.
       #
       # @return [Array<String>]
-      def allowed_urls = @hash["allowed_urls"]
+      def allowed_urls = read_list("allowed_urls")
 
       # Number of days to preserve personal data stored in your key usage history. Set to 0 to
       # prevent personal data storage
@@ -70,9 +68,7 @@ module IdealPostcodes
       #
       # @return [Array<Types::ApiKeyCurrentPurchase>]
       def current_purchases
-        read("current_purchases") do |v|
-          v.map { |item| Types::ApiKeyCurrentPurchase.from_hash(item) }
-        end
+        read_list("current_purchases") { |item| Types::ApiKeyCurrentPurchase.from_hash(item) }
       end
 
       # Accept IP addresses forwarded in the `IDPC-Source-IP` header

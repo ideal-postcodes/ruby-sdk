@@ -40,7 +40,7 @@ module IdealPostcodes
       # List of alternate names for the place
       #
       # @return [Array<String>]
-      def alternatenames = @hash["alternatenames"]
+      def alternatenames = read_list("alternatenames")
 
       # Language represented by 2 letter ISO Code (639-1)
       #
@@ -82,7 +82,7 @@ module IdealPostcodes
       # List of other country codes mapping to this place
       #
       # @return [Array<String>]
-      def cc2 = @hash["cc2"]
+      def cc2 = read_list("cc2")
 
       # Name of first administrative area. Empty string if not available
       #

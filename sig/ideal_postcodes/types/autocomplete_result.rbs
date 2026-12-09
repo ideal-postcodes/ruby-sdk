@@ -9,7 +9,7 @@ module IdealPostcodes
 
       private
 
-      def hydrate_hit: (Hash[String, untyped] value) -> hit
+      def hydrate_hit: (untyped value) -> untyped
     end
   end
 end

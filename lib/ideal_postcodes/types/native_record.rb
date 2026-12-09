@@ -12,14 +12,12 @@ module IdealPostcodes
     # One of PafAddress, MrAddress, NybAddress, PafaAddress, PafwAddress, AbAddress, AbpAddress,
     # UspsAddress, EcadAddress, EcafAddress, HereAddress, GnafAddress, KadasterAddress,
     # KartverketAddress, SdfiAddress, CannarAddress, FodbosaAddress, MoisAddress, UpujpAddress,
-    # BevAddress, BanAddress, SwtAddress, picked by its fields. A record that matches none stays the
-    # decoded hash.
+    # BevAddress, BanAddress, SwtAddress, picked by its fields. A record that matches none, or is
+    # not an object, stays as decoded.
     module NativeRecord
-      # @param value [Hash{String => Object}, nil]
-      # @return [Model, Hash{String => Object}, nil] a variant, or the hash when none matches
+      # @param value [Hash{String => Object}, Object]
+      # @return [Model, Object] a variant, else the value untouched
       def self.from_hash(value)
-        return nil if value.nil?
-
         Union.hydrate(
           value,
           [

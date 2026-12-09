@@ -1,6 +1,7 @@
 module IdealPostcodes
   class Model
-    def self.from_hash: (Hash[String, untyped]? hash) -> instance?
+    def self.from_hash: (Hash[String, untyped] hash) -> instance
+                      | (untyped value) -> untyped
 
     def initialize: (Hash[String, untyped] hash) -> void
 
@@ -19,12 +20,18 @@ module IdealPostcodes
     private
 
     def read: [T] (String key) { (untyped) -> T } -> T?
+
+    def read_list: [T] (String key) { (untyped) -> T } -> Array[T]
+                 | (String key) -> Array[untyped]
+
+    def list_items: [T] (untyped value) { (untyped) -> T } -> Array[T]
+                   | (untyped value) -> Array[untyped]
   end
 
   module Union
     type rule = [untyped, Hash[String, Array[untyped]], Array[String]]
 
-    def self.hydrate: (Hash[String, untyped] value, Array[rule] rules, ?untyped fallback) -> untyped
+    def self.hydrate: (untyped value, Array[rule] rules, ?untyped fallback) -> untyped
 
     private
 

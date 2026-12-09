@@ -13,7 +13,7 @@ module IdealPostcodes
 
       private
 
-      def hydrate_result: (Hash[String, untyped] value) -> result
+      def hydrate_result: (untyped value) -> untyped
     end
   end
 end

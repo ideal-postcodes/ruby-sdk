@@ -9,7 +9,7 @@ module IdealPostcodes
       # All addresses listed at the postcode.
       #
       # @return [Array<Types::AddressListItem>]
-      def result = read("result") { |v| v.map { |item| Types::AddressListItem.from_hash(item) } }
+      def result = read_list("result") { |item| Types::AddressListItem.from_hash(item) }
 
       # @return [Integer]
       def code = @hash["code"]

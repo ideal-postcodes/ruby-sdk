@@ -26,9 +26,7 @@ module IdealPostcodes
       # attribute, which represents the number of paid lookups made on that day.
       #
       # @return [Array<Types::KeyUsageDay>]
-      def dailyCount
-        read("dailyCount") { |v| v.map { |item| Types::KeyUsageDay.from_hash(item) } }
-      end
+      def dailyCount = read_list("dailyCount") { |item| Types::KeyUsageDay.from_hash(item) }
 
       alias daily_count dailyCount
     end

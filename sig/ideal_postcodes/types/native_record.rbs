@@ -28,7 +28,8 @@ module IdealPostcodes
         | Types::SwtAddress
         | Hash[String, untyped]
 
-      def self.from_hash: (Hash[String, untyped]? value) -> t?
+      def self.from_hash: (Hash[String, untyped] value) -> t
+                        | (untyped value) -> untyped
     end
   end
 end

@@ -9,9 +9,7 @@ module IdealPostcodes
       # A list of available contexts for a key
       #
       # @return [Array<Types::AvailableContext>]
-      def contexts
-        read("contexts") { |v| v.map { |item| Types::AvailableContext.from_hash(item) } }
-      end
+      def contexts = read_list("contexts") { |item| Types::AvailableContext.from_hash(item) }
 
       # Returns current context if it is in the list of available contexts for this key.
       #

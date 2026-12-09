@@ -11,7 +11,7 @@ module IdealPostcodes
       # shape, whose `urls` is empty.
       #
       # @return [Array<Types::UkAddressSuggestion, Types::AddressSuggestion>]
-      def hits = read("hits") { |v| v.map { |item| hydrate_hit(item) } }
+      def hits = read_list("hits") { |item| hydrate_hit(item) }
 
       private
 

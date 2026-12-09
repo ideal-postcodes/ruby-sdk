@@ -3,14 +3,15 @@
 module IdealPostcodes
   # The base of every response and type class. It holds the decoded JSON hash as
   # the API sent it: readers decode on first use, unknown fields survive in #to_h,
-  # and a field the API leaves out reads as nil.
+  # a field the API leaves out reads as nil and a list as empty. A value of the
+  # wrong shape is returned as decoded, never raised on.
   class Model
     private_class_method :new
 
-    # @param hash [Hash{String => Object}, nil] a decoded JSON object
-    # @return [Model, nil] nil when hash is nil
+    # @param hash [Hash{String => Object}, Object] a decoded JSON value
+    # @return [Model, Object] the model, or the value untouched when it is not a Hash
     def self.from_hash(hash)
-      hash.nil? ? nil : new(hash)
+      hash.is_a?(Hash) ? new(hash) : hash
     end
 
     def initialize(hash)
@@ -51,13 +52,29 @@ module IdealPostcodes
       value = @hash[key]
       @cache[key] = value.nil? ? nil : yield(value)
     end
+
+    # The list under key, each item decoded by the block once and memoised.
+    def read_list(key, &)
+      return @cache[key] if @cache.key?(key)
+
+      @cache[key] = list_items(@hash[key], &)
+    end
+
+    # A value that is not an Array, nil included, reads as empty.
+    def list_items(value, &)
+      return [] unless value.is_a?(Array)
+
+      block_given? ? value.map(&) : value
+    end
   end
 
   # Picks a union's variant by its rules, in order: a rule matches when every
   # match field holds one of its values and every required key is present.
   module Union
-    # @return [Model, Hash] the matching variant, else fallback's, else the hash untouched
+    # @return [Model, Object] the matching variant, else fallback's, else the value untouched
     def self.hydrate(value, rules, fallback = nil)
+      return value unless value.is_a?(Hash)
+
       rule = rules.find { |_, match, required| matches?(value, match, required) }
       return rule[0].from_hash(value) if rule
 
