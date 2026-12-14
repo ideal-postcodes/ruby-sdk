@@ -55,9 +55,9 @@ module IdealPostcodes
       def zip_classification_code: () -> String
       def city_state_mailing_name_indicator: () -> String
       def carrier_route_rate_sortation: () -> String
-      def finance_number: () -> (String | Float)
-      def congressional_district_number: () -> (String | Float)
-      def county_number: () -> (String | Float)
+      def finance_number: () -> (String | Integer)
+      def congressional_district_number: () -> (String | Integer)
+      def county_number: () -> (String | Integer)
     end
   end
 end

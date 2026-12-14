@@ -12,8 +12,8 @@ module IdealPostcodes
     # One of PafAddress, MrAddress, NybAddress, PafaAddress, PafwAddress, AbAddress, AbpAddress,
     # UspsAddress, EcadAddress, EcafAddress, HereAddress, GnafAddress, KadasterAddress,
     # KartverketAddress, SdfiAddress, CannarAddress, FodbosaAddress, MoisAddress, UpujpAddress,
-    # BevAddress, BanAddress, SwtAddress, picked by its fields. A record that matches none, or is
-    # not an object, stays as decoded.
+    # BevAddress, BanAddress, SwtAddress, SerpAddress, picked by its fields. A record that matches
+    # none, or is not an object, stays as decoded.
     module NativeRecord
       # @param value [Hash{String => Object}, Object]
       # @return [Model, Object] a variant, else the value untouched
@@ -356,6 +356,15 @@ module IdealPostcodes
                 adr_official adr_modified adr_easting adr_northing str_type str_status str_official
                 str_modified str_easting str_northing ortschaftsname plz4 zusatzziffer zip_id
                 gemeindename bfs_nr kantonskürzel sprache validity
+              ]
+            ],
+            [
+              Types::SerpAddress,
+              { "dataset" => ["serp"] },
+              %w[
+                dataset country country_iso country_iso_2 address_line last_line municipality
+                province_code postal_code civic_number unit_number street_name street_type
+                street_direction codes
               ]
             ]
           ]

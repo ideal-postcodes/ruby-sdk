@@ -50,9 +50,9 @@ module IdealPostcodes
 
     # Availability.
     #
-    # Returns public information on an API Key: whether it can be used right now (`available`), the
-    # search contexts the key is licensed for (`contexts`) and the context that best matches the
-    # caller's IP address (`context`).
+    # Returns whether an API key can be used now, the search contexts it is licensed for and the
+    # context that best matches the caller's IP address. The response reports these as `available`,
+    # `contexts` and `context`.
     #
     # @param key [String] API Key
     # @return [Responses::ApiKeyResponse]
@@ -203,9 +203,8 @@ module IdealPostcodes
 
     # Cleanse Address.
     #
-    # Returns the closest matching address for a freeform address input, with Match Level indicators
-    # describing how closely each element of the suggested address matches the input. The more
-    # impaired the input address, the harder it is to cleanse.
+    # Returns the closest match for a freeform address, with match levels for each element. The more
+    # impaired the input, the harder it is to cleanse.
     #
     # @param query [String] Freeform address input to cleanse
     # @param tags [String, Array<String>] Tags
@@ -505,12 +504,15 @@ module IdealPostcodes
     # Find Place.
     #
     # Returns place suggestions for a query, ranked by relevance. Places cover countries,
-    # administrative areas, capitals and other administrative seats.
+    # administrative areas at every level (such as states, counties and districts), capitals and
+    # towns that are the seat of an administrative area. Other towns and villages are not covered,
+    # nor are districts within a town or city: a county seat matches, a district inside it does not.
+    # Historical places are excluded.
     #
     # @param query [String] Specifies the place to query. `q` is accepted as an alias.
     # @param country_iso [String, Array<String>] Filter by Country
     # @param bias_country_iso [String, Array<String>] Bias by country ISO code Boost addresses in
-    #   the given country, as a 3 letter ISO 3166-1 code. Bias by multiple countries with a
+    #   the given country, as a 3-letter ISO 3166-1 code. Bias by multiple countries with a
     #   comma-separated list, e.g. `GBR,IRL`.
     # @param bias_lonlat [String] Bias by Geolocation
     # @param bias_ip [Boolean, String] Bias by Geolocation of IP
@@ -590,7 +592,7 @@ module IdealPostcodes
     # Needs the Management Key.
     #
     # @param key [String] API Key
-    # @param name [String] Licensee individual or organisation name
+    # @param name [String] Licensee individual or company name
     # @param address [String] Licensee's first, second and third line address as well as post town
     #   concatenated by commas
     # @param postcode [String] Licensee's postcode
@@ -665,7 +667,6 @@ module IdealPostcodes
     #
     # @param key [String] API Key
     # @param licensee [String] Licensee Key
-    # @param name [String] Licensee individual or organisation name
     # @param address [String] Licensee's first, second and third line address as well as post town
     #   concatenated by commas
     # @param postcode [String] Licensee's postcode
@@ -673,22 +674,13 @@ module IdealPostcodes
     # @param daily [Hash]
     # @return [Responses::LicenseeResponse]
     # @see https://docs.ideal-postcodes.co.uk/docs/sdks/ruby/endpoints/update-licensee
-    def update_licensee(
-      key,
-      licensee,
-      name: nil,
-      address: nil,
-      postcode: nil,
-      whitelist: nil,
-      daily: nil
-    )
+    def update_licensee(key, licensee, address: nil, postcode: nil, whitelist: nil, daily: nil)
       request(
         "POST",
         "/keys/{key}/licensees/{licensee}",
         :management_key,
         path: { "key" => key, "licensee" => licensee },
         body: {
-          "name" => name,
           "address" => address,
           "postcode" => postcode,
           "whitelist" => whitelist,
@@ -762,8 +754,8 @@ module IdealPostcodes
 
     # Retrieve.
     #
-    # Returns a configuration by name. This request needs no `user_token`, so a browser integration
-    # can read its own configuration at runtime.
+    # Returns a configuration by name. This request needs no Management Key, so a browser
+    # integration can read its own configuration at runtime.
     #
     # @param key [String] API Key
     # @param config [String] Configuration Name
@@ -842,7 +834,7 @@ module IdealPostcodes
 
     # Phone Number Validation.
     #
-    # Validates a phone number and returns its country, its national and international formats, and
+    # Validates a phone number and returns its country, its national and international formats and
     # the network it was originally assigned to.
     #
     # @param query [String] Specifies the phone number to validate. Phone number must include a

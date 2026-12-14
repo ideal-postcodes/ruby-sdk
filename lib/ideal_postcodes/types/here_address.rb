@@ -34,7 +34,7 @@ module IdealPostcodes
       # @return [String]
       def id = @hash["id"]
 
-      # Three character country code based on ISO Standard 3166.
+      # Three-character country code based on ISO Standard 3166.
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
@@ -101,7 +101,7 @@ module IdealPostcodes
       # @return [String, Float]
       def longitude = @hash["longitude"]
 
-      # The full spelling of the street name, including Prefix, Base Name, Suffix, Street Type, and
+      # The full spelling of the street name, including Prefix, Base Name, Suffix, Street Type and
       # Direction on Sign.
       #
       # @return [String]
@@ -132,7 +132,7 @@ module IdealPostcodes
       def order8_name = @hash["order8_name"]
 
       # Identifies the lowest administrative level for a country. This level does not cover the
-      # entire country, (as opposed to the Order-8 Area level which does cover the entire country).
+      # entire country (as opposed to the Order-8 Area level which does cover the entire country).
       # This feature should be used in conjunction with Zone and Order-8 Area for destination
       # selection. The Built-up Area polygon, as published in RDF_CARTO, can also be used for map
       # display.

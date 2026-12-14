@@ -23,7 +23,7 @@ module IdealPostcodes
 
       alias created_at createdAt
 
-      # Licensee individual or organisation name
+      # Licensee individual or company name
       #
       # @return [String]
       def name = @hash["name"]

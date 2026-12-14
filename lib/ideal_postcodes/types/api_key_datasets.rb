@@ -197,6 +197,11 @@ module IdealPostcodes
       #
       # @return [Boolean]
       def uspscleanse = @hash["uspscleanse"]
+
+      # Canada: address validation against Canada Post data
+      #
+      # @return [Boolean]
+      def serp = @hash["serp"]
     end
   end
 end

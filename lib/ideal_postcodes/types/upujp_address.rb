@@ -60,17 +60,17 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -378,7 +378,7 @@ module IdealPostcodes
       # @return [String]
       def str_to_alph = @hash["str_to_alph"]
 
-      # Indicates whether the address range for this street contains even numbers, odd numbers, or
+      # Indicates whether the address range for this street contains even numbers, odd numbers or
       # both.
       #
       # @return [String, Float]

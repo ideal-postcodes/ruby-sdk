@@ -1,0 +1,27 @@
+# Generated from the OpenAPI spec. Do not edit.
+
+module IdealPostcodes
+  module Types
+    class SerpAddress < Model
+      # Known values: "serp"
+      def dataset: () -> String
+      # Known values: "Canada"
+      def country: () -> String
+      # Known values: "CAN"
+      def country_iso: () -> String
+      # Known values: "CA"
+      def country_iso_2: () -> String
+      def address_line: () -> String
+      def last_line: () -> String
+      def municipality: () -> String
+      def province_code: () -> String
+      def postal_code: () -> String
+      def civic_number: () -> String
+      def unit_number: () -> String
+      def street_name: () -> String
+      def street_type: () -> String
+      def street_direction: () -> String
+      def codes: () -> Array[String]
+    end
+  end
+end

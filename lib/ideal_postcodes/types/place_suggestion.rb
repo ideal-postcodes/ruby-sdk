@@ -23,7 +23,7 @@ module IdealPostcodes
       # @return [String]
       def descriptive_name = @hash["descriptive_name"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]

@@ -9,7 +9,7 @@ module IdealPostcodes
     # An address from Ordnance Survey's AddressBase Core, a flat cut of the approved addresses in
     # Great Britain. Each record is one UPRN drawn from the local authority gazetteers: the National
     # Land and Property Gazetteer for England and Wales, the One Scotland Address Gazetteer for
-    # Scotland. It carries the Royal Mail delivery point where one has been matched, property level
+    # Scotland. It carries the Royal Mail delivery point where one has been matched, property-level
     # coordinates, a classification (`classification_code`), the key identifiers (`uprn`,
     # `parent_uprn`, `udprn`, `usrn`, `toid`), the contributing authority (`gss_code`), coordinate
     # quality (`rpc`) and the change the latest supply applied (`change_code`). Ordnance Survey
@@ -37,7 +37,7 @@ module IdealPostcodes
       # @return [String]
       def id = @hash["id"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
@@ -47,7 +47,7 @@ module IdealPostcodes
       # @return [String]
       def dataset = @hash["dataset"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -150,8 +150,8 @@ module IdealPostcodes
 
       # A locality defines an area or geographical identifier within a town, village or hamlet.
       # Locality represents the lower level geographical area. The locality field should be used in
-      # conjunction with the town name and street description fields to uniquely identify geographic
-      # area where there may be more than one within an administrative area.
+      # conjunction with the town name and street description fields to uniquely identify a
+      # geographic area where there may be more than one within an administrative area.
       #
       # @return [String]
       def locality = @hash["locality"]
@@ -245,7 +245,7 @@ module IdealPostcodes
       # county is returned. If this is not present, the county field will fall back to the
       # administrative county. If the administrative county is also not present, the county field
       # will fall back to the traditional county. May be empty in cases where no administrative,
-      # postal or traditional county present.
+      # postal or traditional county is present.
       #
       # @return [String]
       def county = @hash["county"]

@@ -25,33 +25,33 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
 
-      # A house, rural route, contract box, or Post Office Box number. The numeric or alphanumeric
+      # A house, rural route, contract box or Post Office Box number. The numeric or alphanumeric
       # component of an address preceding the street name. Often referred to as house number.
       #
       # @return [String]
       def primary_number = @hash["primary_number"]
 
-      # Number of the sub unit, apartment, suite etc
+      # Number of the subunit, apartment, suite etc
       #
       # @return [String]
       def secondary_number = @hash["secondary_number"]
 
-      # 4 digit ZIP add-on code.
+      # 4-digit ZIP add-on code.
       #
       # @return [String]
       def plus_4_code = @hash["plus_4_code"]
@@ -67,7 +67,7 @@ module IdealPostcodes
       # @return [String]
       def line_2 = @hash["line_2"]
 
-      # Last line of the address comprising of city, state, zip code and zip+4
+      # Last line of the address comprising city, state, ZIP Code and ZIP+4
       #
       # @return [String]
       def last_line = @hash["last_line"]
@@ -88,22 +88,22 @@ module IdealPostcodes
       # record to which an add or delete transaction is being directed. The Update Key Number field
       # is used only when applying transactions to the base file; it is not used in address matching
       # and remains fixed for the life of the record. The field is alphanumeric and consists of the
-      # database segment code (V1, V2, W1, W2, X1, X2, Y1, Y2, Z1, or Z2) and eight characters
+      # database segment code (V1, V2, W1, W2, X1, X2, Y1, Y2, Z1 or Z2) and eight characters
       # containing an alphanumeric value ranging from 00000001 to AAAAAAAA.
       #
       # @return [String]
       def update_key_number = @hash["update_key_number"]
 
       # An alphabetic value that identifies the type of data in the record. - G = General delivery
-      # (5-Digit ZIP, ZIP + 4, and Carrier Route products) - H = High-rise (ZIP + 4 only) - F = Firm
-      # (ZIP + 4 only) - S = Street (5-Digit ZIP, ZIP + 4, and Carrier Route products) - P = PO Box
-      # (5-Digit ZIP, ZIP + 4, and Carrier Route products) - R = Rural route/contract (5-Digit ZIP,
-      # ZIP + 4, and Carrier Route products) - M = Multi-carrier (Carrier Route product only)
+      # (5-Digit ZIP, ZIP + 4 and Carrier Route products) - H = High-rise (ZIP + 4 only) - F = Firm
+      # (ZIP + 4 only) - S = Street (5-Digit ZIP, ZIP + 4 and Carrier Route products) - P = PO Box
+      # (5-Digit ZIP, ZIP + 4 and Carrier Route products) - R = Rural route/contract (5-Digit ZIP,
+      # ZIP + 4 and Carrier Route products) - M = Multi-carrier (Carrier Route product only)
       #
       # @return [String]
       def record_type_code = @hash["record_type_code"]
 
-      # A 4 character ID identifying the postal route for the address. The first character indicates
+      # A 4-character ID identifying the postal route for the address. The first character indicates
       # the route type. Specifically: - "B" indicates PO Box - "H" indicates highway - "C" indicates
       # city - "G" indicates general - "R" indicates rural
       #
@@ -118,7 +118,7 @@ module IdealPostcodes
       # The official name of a street as assigned by a local governing authority. The Street Name
       # field contains only the street name and does not include directionals (EAST, WEST, etc.) or
       # suffixes (ST, DR, BLVD, etc.). This element may also contain literals, such as PO BOX,
-      # GENERAL DELIVERY, USS, PSC, or UNIT.
+      # GENERAL DELIVERY, USS, PSC or UNIT.
       #
       # @return [String]
       def street_name = @hash["street_name"]
@@ -133,7 +133,7 @@ module IdealPostcodes
       # @return [String]
       def street_post_directional_abbreviation = @hash["street_post_directional_abbreviation"]
 
-      # The name of a company, building, apartment complex, shopping center, or other distinguishing
+      # The name of a company, building, apartment complex, shopping center or other distinguishing
       # secondary address information. This field is normally used with firm and highrise records
       # but may also contain literals such as “Postmaster” or “United States Postal Service.”
       #
@@ -142,7 +142,7 @@ module IdealPostcodes
 
       # A descriptive code used to identify the type of address secondary range information in the
       # Address Secondary Range field. This code may be useful in address matching, e.g., the
-      # secondary address numbers may indicate apartment, suite, or trailer numbers.
+      # secondary address numbers may indicate apartment, suite or trailer numbers.
       #
       # @return [String]
       def address_secondary_abbreviation = @hash["address_secondary_abbreviation"]
@@ -152,7 +152,7 @@ module IdealPostcodes
       # firm record, while alternate records (represented as "A") are individual delivery points.
       # Base records are generally preferred over alternate records. Government deliveries will only
       # be listed on alternate records with the appropriate government building indicator (federal,
-      # state, or city) set.
+      # state or city) set.
       #
       # @return [String]
       def base_alternate_code = @hash["base_alternate_code"]
@@ -181,13 +181,13 @@ module IdealPostcodes
       # @return [String]
       def government_building_indicator = @hash["government_building_indicator"]
 
-      # A 2-character abbreviation for the name of a state, U.S. territory, or armed forces ZIP Code
-      # designation. If APO/FPO/DPO, then the state abbreviation will be “AA,” “AE,” or “AP.”
+      # A 2-character abbreviation for the name of a state, U.S. territory or armed forces ZIP Code
+      # designation. If APO/FPO/DPO, then the state abbreviation will be “AA,” “AE” or “AP.”
       #
       # @return [String]
       def state_abbreviation = @hash["state_abbreviation"]
 
-      # Full name of a state, U.S. territory, or armed forces ZIP Code designation.
+      # Full name of a state, U.S. territory or armed forces ZIP Code designation.
       #
       # @return [String]
       def state = @hash["state"]
@@ -202,7 +202,7 @@ module IdealPostcodes
       # @return [String]
       def urbanization_city_state_key = @hash["urbanization_city_state_key"]
 
-      # In the Carrier Route, Five-Digit ZIP Code, Delivery Statistics, and ZIP + 4 products, an
+      # In the Carrier Route, Five-Digit ZIP Code, Delivery Statistics and ZIP + 4 products, an
       # index to the City State product record that provides the preferred last-line name for this
       # address range. In the City State product, the preferred last line city/state key contains
       # the key value of a City State product record that has the default preferred or alternate
@@ -238,16 +238,16 @@ module IdealPostcodes
       def preferred_city = @hash["preferred_city"]
 
       # The type of locale identified in the city/state name. The facility may be a USPS facility,
-      # such as a post office, station, or branch, or it may be a non-postal place name. City/state
+      # such as a post office, station or branch, or it may be a non-postal place name. City/state
       # name facility codes include the following: - B = Branch - C = Community post office (CPO) -
-      # N = Non-postal community name, former USPS facility, or place name - P = Post Office - S =
+      # N = Non-postal community name, former USPS facility or place name - P = Post Office - S =
       # Station - U = Urbanization
       #
       # @return [String]
       def city_state_name_facility_code = @hash["city_state_name_facility_code"]
 
       # A field that describes the type of ZIP area that a 5-digit ZIP Code serves, e.g., a single
-      # educational institution, post office boxes only, or a single address that has unusually high
+      # educational institution, post office boxes only or a single address that has unusually high
       # mail volume or many different addresses. - M = Military ZIP Code - P = ZIP Code having only
       # Post Office Boxes - U = Unique ZIP Code (ZIP assigned to a single organization) - Blank =
       # Standard ZIP with many addresses assigned to it
@@ -270,24 +270,25 @@ module IdealPostcodes
       def carrier_route_rate_sortation = @hash["carrier_route_rate_sortation"]
 
       # A code assigned to Postal Service facilities (primarily Post Offices) to collect cost and
-      # statistical data and compile revenue and expense data.
+      # statistical data and compile revenue and expense data. Returned as an integer, so leading
+      # zeros are dropped: pad to 6 digits to recover the code. An empty string if not available.
       #
-      # @return [String, Float]
+      # @return [String, Integer]
       def finance_number = @hash["finance_number"]
 
       # A standard value identifying a geographic area within the United States served by a member
-      # of the U.S. House of Representatives. If Army/Air Force (APO), Fleet Post Office (FPO), or
-      # Diplomatic/Defense Post Office (DPO), this field will be blank. If there is only one member
-      # of Congress within a state, the code will be "AL" (at large).
+      # of the U.S. House of Representatives, returned as an integer, e.g. `12`. An empty string for
+      # APO/FPO/DPO addresses and for states with a single at-large member.
       #
-      # @return [String, Float]
+      # @return [String, Integer]
       def congressional_district_number = @hash["congressional_district_number"]
 
-      # The Federal Information Processing Standard (FIPS) code assigned to a given county or parish
-      # within a state. In Alaska, it identifies a region within the state. If APO/FPO/DPO, and the
-      # record type is “S,” “H,” or “F,” the county number will be blank.
+      # The 3-digit Federal Information Processing Standard (FIPS) code of the county or parish
+      # within its state. In Alaska it identifies a region within the state. Returned as an integer,
+      # so leading zeros are dropped: `61` is FIPS code `061`. Pad to 3 digits to recover the code.
+      # An empty string for APO/FPO/DPO addresses whose record type is "S", "H" or "F".
       #
-      # @return [String, Float]
+      # @return [String, Integer]
       def county_number = @hash["county_number"]
     end
   end

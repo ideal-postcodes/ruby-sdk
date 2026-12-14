@@ -6,6 +6,9 @@ module IdealPostcodes
   module Types
     # Invalid Phone Number Object
     class InvalidPhoneNumber < Model
+      # `false`: the number cannot be parsed or is not a valid phone number. Every other field is
+      # null
+      #
       # @return [Boolean]
       def valid = @hash["valid"]
 
@@ -19,12 +22,12 @@ module IdealPostcodes
       # @return [nil]
       def international_format = @hash["international_format"]
 
-      # Country code in 3 letter ISO format
+      # Country code in 3-letter ISO format
       #
       # @return [nil]
       def iso_country = @hash["iso_country"]
 
-      # Country code in 2 letter ISO format
+      # Country code in 2-letter ISO format
       #
       # @return [nil]
       def iso_country_2 = @hash["iso_country_2"]

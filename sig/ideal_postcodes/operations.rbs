@@ -69,7 +69,8 @@ module IdealPostcodes
         ?abp: bool,
         ?nip: bool,
         ?gbrcleanse: bool,
-        ?uspscleanse: bool
+        ?uspscleanse: bool,
+        ?serp: bool
       }
       | {
         ?"pafa" => bool,
@@ -104,7 +105,8 @@ module IdealPostcodes
         ?"abp" => bool,
         ?"nip" => bool,
         ?"gbrcleanse" => bool,
-        ?"uspscleanse" => bool
+        ?"uspscleanse" => bool,
+        ?"serp" => bool
       }
 
     type create_licensee_daily = { ?limit: Integer? } | { ?"limit" => Integer? }
@@ -270,7 +272,6 @@ module IdealPostcodes
     def update_licensee: (
       String key,
       String licensee,
-      ?name: String?,
       ?address: String?,
       ?postcode: String?,
       ?whitelist: Array[String]?,

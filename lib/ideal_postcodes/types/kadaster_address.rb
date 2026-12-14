@@ -27,12 +27,12 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -42,7 +42,7 @@ module IdealPostcodes
       # @return [String]
       def line_1 = @hash["line_1"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]

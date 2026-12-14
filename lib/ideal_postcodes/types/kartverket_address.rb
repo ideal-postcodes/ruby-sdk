@@ -26,12 +26,12 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -48,7 +48,7 @@ module IdealPostcodes
       # @return [String]
       def line_2 = @hash["line_2"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -208,7 +208,7 @@ module IdealPostcodes
       # @return [String]
       def grunnkretsnavn = @hash["grunnkretsnavn"]
 
-      # Unique 8 digit identifier of a parish.
+      # Unique 8-digit identifier of a parish.
       #
       # @return [String]
       def soknenummer = @hash["soknenummer"]
@@ -223,7 +223,7 @@ module IdealPostcodes
       # @return [String]
       def organisasjonsnummer = @hash["organisasjonsnummer"]
 
-      # 4 digit code for tettsted (urban settlement).
+      # 4-digit code for tettsted (urban settlement).
       #
       # @return [String]
       def tettstednummer = @hash["tettstednummer"]

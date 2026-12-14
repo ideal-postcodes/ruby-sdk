@@ -6,6 +6,9 @@ module IdealPostcodes
   module Types
     # Unknown Email Object
     class UnknownEmail < Model
+      # `unknown`: the address could not be checked. Every other field is null and `suggestions` is
+      # empty
+      #
       # @return [String]
       def result = @hash["result"]
 

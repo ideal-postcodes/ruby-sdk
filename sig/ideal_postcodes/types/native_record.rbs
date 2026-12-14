@@ -26,6 +26,7 @@ module IdealPostcodes
         | Types::BevAddress
         | Types::BanAddress
         | Types::SwtAddress
+        | Types::SerpAddress
         | Hash[String, untyped]
 
       def self.from_hash: (Hash[String, untyped] value) -> t

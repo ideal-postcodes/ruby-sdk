@@ -14,7 +14,7 @@ module IdealPostcodes
     # `""`.
     #
     # The API returns attributes sourced from a one-to-many table (address aliases, site geocodes,
-    # locality aliases, street locality aliases) as a single comma separated string, with one
+    # locality aliases, street locality aliases) as a single comma-separated string, with one
     # element per related record. Related lists share an ordering, so the nth element of each
     # describes the same record.
     class GnafAddress < Model
@@ -31,12 +31,12 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -51,7 +51,7 @@ module IdealPostcodes
       # @return [String]
       def line_2 = @hash["line_2"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -72,7 +72,7 @@ module IdealPostcodes
       # @return [String, Float]
       def longitude = @hash["longitude"]
 
-      # The Persistent Identifier is unique to the real world feature this record represents.
+      # The Persistent Identifier is unique to the real-world feature this record represents.
       #
       # @return [String]
       def address_detail_pid = @hash["address_detail_pid"]
@@ -205,8 +205,7 @@ module IdealPostcodes
       # @return [String]
       def private_street = @hash["private_street"]
 
-      # Generic parcel id field derived from the Geoscape Australia's Cadastre parcel where
-      # available.
+      # Generic parcel id field derived from Geoscape Australia's Cadastre parcel where available.
       #
       # @return [String]
       def legal_parcel_id = @hash["legal_parcel_id"]
@@ -225,7 +224,7 @@ module IdealPostcodes
       # @return [String]
       def primary_secondary = @hash["primary_secondary"]
 
-      # Comma separated alias types for this address (e.g. "Synonym"), one per alias record.
+      # Comma-separated alias types for this address (e.g. "Synonym"), one per alias record.
       #
       # @return [String]
       def alias_type_code = @hash["alias_type_code"]
@@ -267,46 +266,46 @@ module IdealPostcodes
       # @return [String]
       def address_site_name = @hash["address_site_name"]
 
-      # Comma separated identifiers relating to each geocoded site (e.g. "Transformer 75658"), one
+      # Comma-separated identifiers relating to each geocoded site (e.g. "Transformer 75658"), one
       # per site geocode record.
       #
       # @return [String]
       def geocode_site_name = @hash["geocode_site_name"]
 
-      # Comma separated abbreviations for each site geocode feature (e.g. "PRCL") (SAWG 7.4.1), one
+      # Comma-separated abbreviations for each site geocode feature (e.g. "PRCL") (SAWG 7.4.1), one
       # per site geocode record.
       #
       # @return [String]
       def site_geocode_type_code = @hash["site_geocode_type_code"]
 
-      # Comma separated spatial precision of each site geocode, expressed as a number in the range 1
+      # Comma-separated spatial precision of each site geocode, expressed as a number in the range 1
       # (unique identification of feature) to 6 (feature associated to region i.e. postcode).
       #
       # @return [String]
       def reliability_code = @hash["reliability_code"]
 
-      # Comma separated measurements (metres) of each site geocode from other geocodes associated
+      # Comma-separated measurements (metres) of each site geocode from other geocodes associated
       # with the same address persistent identifier.
       #
       # @return [String]
       def site_boundary_extent = @hash["site_boundary_extent"]
 
-      # Comma separated planimetric accuracy of each site geocode.
+      # Comma-separated planimetric accuracy of each site geocode.
       #
       # @return [String]
       def site_planimetric_accuracy = @hash["site_planimetric_accuracy"]
 
-      # Comma separated elevation of each site geocode. This field is not currently populated.
+      # Comma-separated elevation of each site geocode. This field is not currently populated.
       #
       # @return [String]
       def elevation = @hash["elevation"]
 
-      # Comma separated longitude of each site geocode (GDA2020).
+      # Comma-separated longitude of each site geocode (GDA2020).
       #
       # @return [String]
       def site_longitude = @hash["site_longitude"]
 
-      # Comma separated latitude of each site geocode (GDA2020).
+      # Comma-separated latitude of each site geocode (GDA2020).
       #
       # @return [String]
       def site_latitude = @hash["site_latitude"]
@@ -314,7 +313,7 @@ module IdealPostcodes
       # @return [String, Integer]
       def geocode_type_priority_order = @hash["geocode_type_priority_order"]
 
-      # Comma separated priority order of each site geocode type, 1 (most precise) to 29 (least
+      # Comma-separated priority order of each site geocode type, 1 (most precise) to 29 (least
       # precise), one per site geocode record.
       #
       # @return [String]
@@ -339,17 +338,17 @@ module IdealPostcodes
       # @return [String, Integer]
       def locality_gnaf_reliability_code = @hash["locality_gnaf_reliability_code"]
 
-      # Comma separated alias names for the locality or suburb.
+      # Comma-separated alias names for the locality or suburb.
       #
       # @return [String]
       def locality_alias_name = @hash["locality_alias_name"]
 
-      # Comma separated postcodes, one per locality alias.
+      # Comma-separated postcodes, one per locality alias.
       #
       # @return [String]
       def locality_alias_postcode = @hash["locality_alias_postcode"]
 
-      # Comma separated alias type codes, one per locality alias.
+      # Comma-separated alias type codes, one per locality alias.
       #
       # @return [String]
       def locality_alias_type_code = @hash["locality_alias_type_code"]
@@ -373,7 +372,7 @@ module IdealPostcodes
       # @return [String]
       def mb_2021_code = @hash["mb_2021_code"]
 
-      # Comma separated join type codes, one per primary/secondary link on this address. Each is 1
+      # Comma-separated join type codes, one per primary/secondary link on this address. Each is 1
       # OR 2 when the root address:-
       #
       # @return [String]
@@ -415,24 +414,24 @@ module IdealPostcodes
       # @return [String, Integer]
       def street_locality_gnaf_reliability_code = @hash["street_locality_gnaf_reliability_code"]
 
-      # Comma separated street alias names. e.g. "Poplar".
+      # Comma-separated street alias names. e.g. "Poplar".
       #
       # @return [String]
       def street_locality_alias_street_name = @hash["street_locality_alias_street_name"]
 
-      # Comma separated street type codes, one per street alias. e.g. "Place".
+      # Comma-separated street type codes, one per street alias. e.g. "Place".
       #
       # @return [String]
       def street_locality_alias_street_type_code = @hash["street_locality_alias_street_type_code"]
 
-      # Comma separated street suffix codes, one per street alias. e.g. "West".
+      # Comma-separated street suffix codes, one per street alias. e.g. "West".
       #
       # @return [String]
       def street_locality_alias_street_suffix_code
         @hash["street_locality_alias_street_suffix_code"]
       end
 
-      # Comma separated alias type codes, one per street alias.
+      # Comma-separated alias type codes, one per street alias.
       #
       # @return [String]
       def street_locality_alias_type_code = @hash["street_locality_alias_type_code"]
@@ -454,7 +453,7 @@ module IdealPostcodes
       # @return [String]
       def street_type_name = @hash["street_type_name"]
 
-      # Comma separated abbreviations of the street type, one per street alias. e.g. "St".
+      # Comma-separated abbreviations of the street type, one per street alias. e.g. "St".
       #
       # @return [String]
       def street_locality_alias_street_type_name = @hash["street_locality_alias_street_type_name"]

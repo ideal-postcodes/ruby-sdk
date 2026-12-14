@@ -22,12 +22,12 @@ module IdealPostcodes
       # @return [String]
       def dataset = @hash["dataset"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -37,7 +37,7 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -168,7 +168,7 @@ module IdealPostcodes
       # @return [String]
       def post_county = @hash["post_county"]
 
-      # The seven character Eircode has an A65 F4E2 format. The Eircode is a mandatory address
+      # The seven-character Eircode has an A65 F4E2 format. The Eircode is a mandatory address
       # element. The last line of a Postal Address will contain the Eircode, displayed with a space.
       # e.g. `A65 F4E2`.
       #
@@ -192,7 +192,7 @@ module IdealPostcodes
       def latitude = @hash["latitude"]
 
       # The unique identifier in the ECAF is the `ecaf_id`. This unique identifier allows each
-      # address in the ECAF to be uniquely identified. It can also be used as index once the data
+      # address in the ECAF to be uniquely identified. It can also be used as an index once the data
       # has been imported into a relational database. This is a numeric field that can store values
       # from 0 to 2,147,483,647. It is represented as a number up to 10 digits long. All other
       # fields in ECAF are alphanumeric.

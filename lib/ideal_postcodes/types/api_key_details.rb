@@ -57,7 +57,7 @@ module IdealPostcodes
       # @return [Types::ApiKeyDatasets]
       def datasets = read("datasets") { |v| Types::ApiKeyDatasets.from_hash(v) }
 
-      # Automated topup status
+      # Automated top-up status
       #
       # @return [Types::ApiKeyAutomatedTopup]
       def automated_topups

@@ -42,7 +42,7 @@ module IdealPostcodes
       # @return [Array<String>]
       def alternatenames = read_list("alternatenames")
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -57,7 +57,7 @@ module IdealPostcodes
       # @return [String, Float]
       def longitude = @hash["longitude"]
 
-      # GeoNames single letter feature class (http://www.geonames.org/export/codes.html). Only two
+      # GeoNames single-letter feature class (http://www.geonames.org/export/codes.html). Only two
       # are indexed
       #
       # @return [String]
@@ -68,12 +68,12 @@ module IdealPostcodes
       # @return [String]
       def feature_code = @hash["feature_code"]
 
-      # 2 letter ISO country code. Empty string if not available
+      # 2-letter ISO country code. Empty string if not available
       #
       # @return [String]
       def country_code = @hash["country_code"]
 
-      # 3 letter ISO country code derived from `country_code`. Empty string if the country cannot be
+      # 3-letter ISO country code derived from `country_code`. Empty string if the country cannot be
       # resolved
       #
       # @return [String]
@@ -124,7 +124,7 @@ module IdealPostcodes
       # @return [String]
       def admin4_code = @hash["admin4_code"]
 
-      # Population at place. Represented as a string as it can be larger than a 32 bit integer
+      # Population at place. Represented as a string as it can be larger than a 32-bit integer
       #
       # @return [String]
       def population = @hash["population"]

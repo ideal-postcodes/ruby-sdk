@@ -43,12 +43,12 @@ module IdealPostcodes
       # @return [String]
       def dataset = @hash["dataset"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -58,7 +58,7 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -107,7 +107,8 @@ module IdealPostcodes
       def county_code = @hash["county_code"]
 
       # UPRN stands for Unique Property Reference Number and is maintained by the Ordnance Survey
-      # (OS). Local governments in the UK have allocated a unique number for each land or property.
+      # (OS). Local governments in the UK have allocated a unique number for each piece of land or
+      # property.
       #
       # @return [String]
       def uprn = @hash["uprn"]

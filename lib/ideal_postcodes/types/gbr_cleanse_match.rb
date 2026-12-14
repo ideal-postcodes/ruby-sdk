@@ -6,61 +6,85 @@ module IdealPostcodes
   module Types
     # Address Match
     class GbrCleanseMatch < Model
-      # Originally submitted query
+      # The address searched, which is your query with any `postcode`, `post_town` or `county` from
+      # the request appended
       #
       # @return [String]
       def query = @hash["query"]
 
-      # Nearest matching address
+      # The nearest address. Weak or nonsense input still returns one, so check `confidence` and
+      # `fit` before using it
       #
       # @return [Types::Address]
       def match = read("match") { |v| Types::Address.from_hash(v) }
 
-      # The number of addresses we matched to the input. We return the closest match by default.
+      # The number of candidate addresses the search considered, up to 10. Cleanse returns the
+      # closest one.
       #
       # @return [Integer]
       def count = @hash["count"]
 
-      # A score represented as a number between 1 and 0. Fit compares the address elements present
-      # in your query against the matching address elements. It does not incorporate elements you
-      # have not presented in the score. Fit and `confidence` are usually equal. Base decisions on
-      # `confidence`.
+      # The share of your input found in the matched address, from 0 to 1. Words the address does
+      # not explain lower it, so a wrong address scores a low fit. Elements you leave out do not
+      # lower it. Read it alongside `confidence`: a correct address given with little detail and a
+      # wrong address can have similar confidence, but the wrong one has the lower fit.
       #
       # @return [Float]
       def fit = @hash["fit"]
 
-      # A confidence score represented as a number between 1 and 0. 1 indicates a full match. 0
-      # indicates no complete matching elements.
+      # The share of the matched address that your input confirms, from 0 to 1. Each incorrect,
+      # missing or misspelt element lowers it, so an input without a postcode or post town scores
+      # lower even when the address is right. It is also lowered when another address matches the
+      # input nearly as well. 0 means no element of the matched address appears in the input: the
+      # address is a guess, but it is still returned and still costs a lookup.
       #
       # @return [Float]
       def confidence = @hash["confidence"]
 
-      # Match indicator for the organisation
+      # How closely the organisation of the matched address appears in the input. FULL: appears in
+      # the input in full. PARTIAL: appears with small differences, such as an abbreviation or a
+      # typo. INCORRECT: only a trace appears in the input. MISSING: does not appear in the input.
+      # NA: the matched address has no such element.
       #
       # @return [String]
       def organisation_match = @hash["organisation_match"]
 
-      # Match indicator for the premise
+      # How closely the premise of the matched address appears in the input. FULL: appears in the
+      # input in full. PARTIAL: appears with small differences, such as an abbreviation or a typo.
+      # INCORRECT: only a trace appears in the input. MISSING: does not appear in the input. NA: the
+      # matched address has no such element.
       #
       # @return [String]
       def premise_match = @hash["premise_match"]
 
-      # Match indicator for the postcode
+      # How closely the postcode of the matched address appears in the input. FULL: appears in the
+      # input in full. PARTIAL: appears with small differences, such as an abbreviation or a typo.
+      # INCORRECT: only a trace appears in the input. MISSING: does not appear in the input. NA: the
+      # matched address has no such element.
       #
       # @return [String]
       def postcode_match = @hash["postcode_match"]
 
-      # Match indicator for the street
+      # How closely the street of the matched address appears in the input. FULL: appears in the
+      # input in full. PARTIAL: appears with small differences, such as an abbreviation or a typo.
+      # INCORRECT: only a trace appears in the input. MISSING: does not appear in the input. NA: the
+      # matched address has no such element.
       #
       # @return [String]
       def thoroughfare_match = @hash["thoroughfare_match"]
 
-      # Match indicator for the locality
+      # How closely the locality of the matched address appears in the input. FULL: appears in the
+      # input in full. PARTIAL: appears with small differences, such as an abbreviation or a typo.
+      # INCORRECT: only a trace appears in the input. MISSING: does not appear in the input. NA: the
+      # matched address has no such element.
       #
       # @return [String]
       def locality_match = @hash["locality_match"]
 
-      # Match indicator for the post_town
+      # How closely the post town of the matched address appears in the input. FULL: appears in the
+      # input in full. PARTIAL: appears with small differences, such as an abbreviation or a typo.
+      # INCORRECT: only a trace appears in the input. MISSING: does not appear in the input. NA: the
+      # matched address has no such element.
       #
       # @return [String]
       def post_town_match = @hash["post_town_match"]

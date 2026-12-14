@@ -6,6 +6,9 @@ module IdealPostcodes
   module Types
     # Email Object
     class Email < Model
+      # `not_deliverable` when the address was found not to accept email, otherwise `deliverable`.
+      # Agrees with `deliverable`
+      #
       # @return [String]
       def result = @hash["result"]
 
@@ -24,8 +27,8 @@ module IdealPostcodes
       # @return [Boolean]
       def free = @hash["free"]
 
-      # Returns `true` if email address represents an organisational role like `admin`, `support`,
-      # `postmaster` etc
+      # Returns `true` if the address belongs to a role rather than a person, such as `admin`,
+      # `support` or `postmaster`
       #
       # @return [Boolean]
       def role = @hash["role"]

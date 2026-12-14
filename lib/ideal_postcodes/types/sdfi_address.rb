@@ -30,12 +30,12 @@ module IdealPostcodes
       # @return [String]
       def country = @hash["country"]
 
-      # 3 letter country code (ISO 3166-1)
+      # 3-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso = @hash["country_iso"]
 
-      # 2 letter country code (ISO 3166-1)
+      # 2-letter country code (ISO 3166-1)
       #
       # @return [String]
       def country_iso_2 = @hash["country_iso_2"]
@@ -56,7 +56,7 @@ module IdealPostcodes
       # @return [String]
       def line_2 = @hash["line_2"]
 
-      # Language represented by 2 letter ISO Code (639-1)
+      # Language represented by 2-letter ISO Code (639-1)
       #
       # @return [String]
       def language = @hash["language"]
@@ -124,7 +124,7 @@ module IdealPostcodes
       # @return [String]
       def nedlagt = @hash["nedlagt"]
 
-      # Four digit street identifier.
+      # Four-digit street identifier.
       #
       # @return [String]
       def vejkode = @hash["vejkode"]
@@ -258,7 +258,7 @@ module IdealPostcodes
       # @return [String]
       def ddkn_km10 = @hash["ddkn_km10"]
 
-      # Four digit identifier of the municipality in which the address is located.
+      # Four-digit identifier of the municipality in which the address is located.
       #
       # @return [String]
       def kommunekode = @hash["kommunekode"]
@@ -278,7 +278,7 @@ module IdealPostcodes
       # @return [String]
       def landsdelsnavn = @hash["landsdelsnavn"]
 
-      # Four digit identifier of the region in which the address is located.
+      # Four-digit identifier of the region in which the address is located.
       #
       # @return [String]
       def regionskode = @hash["regionskode"]
@@ -359,7 +359,7 @@ module IdealPostcodes
       # @return [String]
       def politikredsnavn = @hash["politikredsnavn"]
 
-      # Four digit identifier of the judicial district in which the address is located.
+      # Four-digit identifier of the judicial district in which the address is located.
       #
       # @return [String]
       def retskredskode = @hash["retskredskode"]

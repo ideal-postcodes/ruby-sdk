@@ -6,17 +6,17 @@ module IdealPostcodes
   module Types
     # AvailableContext
     class AvailableContext < Model
-      # 3 letter ISO code
+      # 3-letter ISO code
       #
       # @return [String]
       def iso_3 = @hash["iso_3"]
 
-      # 2 letter ISO code
+      # 2-letter ISO code
       #
       # @return [String]
       def iso_2 = @hash["iso_2"]
 
-      # Country descriptor to show in Address Finder
+      # Country descriptor to show in an address autocomplete widget
       #
       # @return [String]
       def description = @hash["description"]

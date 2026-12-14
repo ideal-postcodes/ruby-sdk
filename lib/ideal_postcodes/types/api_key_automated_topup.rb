@@ -6,7 +6,7 @@ module IdealPostcodes
   module Types
     # API Key Automated Topup
     #
-    # Automated topup status
+    # Automated top-up status
     class ApiKeyAutomatedTopup < Model
       # Indicates whether automated top-ups are enabled
       #
