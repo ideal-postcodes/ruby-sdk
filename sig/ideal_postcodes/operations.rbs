@@ -15,6 +15,102 @@ module IdealPostcodes
   end
 
   module Operations : _Requester
+    type update_key_details_daily_limit = { ?limit: Integer? } | { ?"limit" => Integer? }
+
+    type update_key_details_monthly_limit = { ?limit: Integer? } | { ?"limit" => Integer? }
+
+    type update_key_details_individual_limit = { ?limit: Integer? } | { ?"limit" => Integer? }
+
+    type update_key_details_notifications = {
+        ?emails: Array[String],
+        ?enabled: bool,
+        ?balance_threshold: Integer?,
+        ?no_balance: bool,
+        ?limit_reached: bool
+      }
+      | {
+        ?"emails" => Array[String],
+        ?"enabled" => bool,
+        ?"balance_threshold" => Integer?,
+        ?"no_balance" => bool,
+        ?"limit_reached" => bool
+      }
+
+    type update_key_details_datasets = {
+        ?pafa: bool,
+        ?pafw: bool,
+        ?usps: bool,
+        ?hereap: bool,
+        ?herehk: bool,
+        ?herei: bool,
+        ?herem: bool,
+        ?heremea: bool,
+        ?heremeas: bool,
+        ?herena: bool,
+        ?hereo: bool,
+        ?heresa: bool,
+        ?heret: bool,
+        ?hereee: bool,
+        ?herewe: bool,
+        ?phone: bool,
+        ?email: bool,
+        ?gnaf: bool,
+        ?kadaster: bool,
+        ?kartverket: bool,
+        ?sdfi: bool,
+        ?cannar: bool,
+        ?fodbosa: bool,
+        ?mois: bool,
+        ?upujp: bool,
+        ?bev: bool,
+        ?ban: bool,
+        ?swt: bool,
+        ?ab: bool,
+        ?abp: bool,
+        ?nip: bool,
+        ?gbrcleanse: bool,
+        ?uspscleanse: bool
+      }
+      | {
+        ?"pafa" => bool,
+        ?"pafw" => bool,
+        ?"usps" => bool,
+        ?"hereap" => bool,
+        ?"herehk" => bool,
+        ?"herei" => bool,
+        ?"herem" => bool,
+        ?"heremea" => bool,
+        ?"heremeas" => bool,
+        ?"herena" => bool,
+        ?"hereo" => bool,
+        ?"heresa" => bool,
+        ?"heret" => bool,
+        ?"hereee" => bool,
+        ?"herewe" => bool,
+        ?"phone" => bool,
+        ?"email" => bool,
+        ?"gnaf" => bool,
+        ?"kadaster" => bool,
+        ?"kartverket" => bool,
+        ?"sdfi" => bool,
+        ?"cannar" => bool,
+        ?"fodbosa" => bool,
+        ?"mois" => bool,
+        ?"upujp" => bool,
+        ?"bev" => bool,
+        ?"ban" => bool,
+        ?"swt" => bool,
+        ?"ab" => bool,
+        ?"abp" => bool,
+        ?"nip" => bool,
+        ?"gbrcleanse" => bool,
+        ?"uspscleanse" => bool
+      }
+
+    type create_licensee_daily = { ?limit: Integer? } | { ?"limit" => Integer? }
+
+    type update_licensee_daily = { ?limit: Integer? } | { ?"limit" => Integer? }
+
     def postcodes: (
       String postcode,
       ?filter: (String | Array[String])?,
@@ -32,14 +128,14 @@ module IdealPostcodes
     def update_key_details: (
       String key,
       ?name: String?,
-      ?daily_limit: Hash[String, untyped]?,
-      ?monthly_limit: Hash[String, untyped]?,
-      ?individual_limit: Hash[String, untyped]?,
+      ?daily_limit: update_key_details_daily_limit?,
+      ?monthly_limit: update_key_details_monthly_limit?,
+      ?individual_limit: update_key_details_individual_limit?,
       ?allowed_urls: Array[String]?,
       ?redact_days: Integer?,
-      ?notifications: Hash[String, untyped]?,
+      ?notifications: update_key_details_notifications?,
       ?ip_forwarding: bool?,
-      ?datasets: Hash[String, untyped]?
+      ?datasets: update_key_details_datasets?
     ) -> Responses::ApiKeyDetailsResponse
 
     def key_usage: (
@@ -164,7 +260,7 @@ module IdealPostcodes
       ?address: String?,
       ?postcode: String?,
       ?whitelist: Array[String]?,
-      ?daily: Hash[String, untyped]?
+      ?daily: create_licensee_daily?
     ) -> Responses::LicenseeResponse
 
     def retrieve_licensee: (String key, String licensee) -> Responses::LicenseeResponse
@@ -178,7 +274,7 @@ module IdealPostcodes
       ?address: String?,
       ?postcode: String?,
       ?whitelist: Array[String]?,
-      ?daily: Hash[String, untyped]?
+      ?daily: update_licensee_daily?
     ) -> Responses::LicenseeResponse
 
     def regenerate_licensee_key: (String key, String licensee) -> Responses::LicenseeResponse
